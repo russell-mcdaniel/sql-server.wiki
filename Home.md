@@ -4,7 +4,9 @@
 
 # Database
 
-The [[Learning Database]] is the foundational artifact for most of the content in the repository. You'll want to deploy and familiarize yourself with this early on.
+The [[Learning Database]] is the foundational artifact for most of the content in the repository.
+
+You'll want to deploy and familiarize yourself with this early on.
 
 # Miscellaneous
 
