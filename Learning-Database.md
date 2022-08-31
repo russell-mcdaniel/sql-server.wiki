@@ -31,20 +31,21 @@ erDiagram
 
 The list of entities that compose the Learning database.
 
-* Institution
-* Campus. A fully online institution may not have a campus or buildings.
-* Building
-* Classroom
-* Department
-* Professor
-* Course
-* Term. Identifies an instance of a term for an academic year (e.g. Fall 2022).
-* TermPeriod. Based on the specified system (e.g. Spring or Fall for semester-based systems).
-* TermSystem. Specifies how the academic year is divided into terms such as semesters or quarters ([reference](https://en.wikipedia.org/wiki/Academic_term)).
-* Student
-* Major
-* MajorEmphasis
-* Minor
+| Entity       | Description  |
+|--------------|--------------|
+| Institution  |              |
+| Campus       | A fully online institution may not have a campus or buildings. |
+| Building     |              |
+| Classroom    |              |
+| Department   |              |
+| Professor    |              |
+| Course       |              |
+| Term         | Identifies an instance of a term for an academic year (e.g. Fall 2022). |
+| TermPeriod   | Based on the specified system (e.g. Spring or Fall for semester-based systems). |
+| TermSystem   | Specifies how the academic year is divided into terms such as semesters or quarters ([reference](https://en.wikipedia.org/wiki/Academic_term)). |
+| Student      |              |
+| Major        |              |
+| Minor        |              |
 
 # Configuration
 
