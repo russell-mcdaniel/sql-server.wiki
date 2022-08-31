@@ -4,6 +4,8 @@ The Learning database is the base artifact for most feature, tool, and script de
 
 # Diagram
 
+Here is an [ER diagram](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model) for the database created using [Mermaid](https://mermaid-js.github.io/mermaid/).
+
 ```mermaid
 erDiagram
   Institution ||--o{ Campus : has
