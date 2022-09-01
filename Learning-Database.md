@@ -76,9 +76,9 @@ The list of entities that compose the Learning database.
 | Curriculum   |                   |              |
 |              | Course            | The catalog of courses offered by a department. |
 |              | Major             | The catalog of major programs per institution. |
-|              | MajorCourse       | The required courses to complete a major. |
+|              | MajorCourse       | The courses required to complete a major. |
 |              | Minor             | The catalog of minor programs per institution. |
-|              | MinorCourse       | The required courses to complete a minor. |
+|              | MinorCourse       | The courses required to complete a minor. |
 |              |                   |              |
 | Enrollment   |                   |              |
 |              | Term              | Defines a term for an academic year (e.g. Fall 2022). |
