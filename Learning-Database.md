@@ -1,6 +1,6 @@
 > Work In Progress
 
-The Learning database is the base artifact for most feature, tool, and script demonstrations in the repository. It represents a simple course tracking database for an educational institution.
+The Learning database is the base artifact for most feature, tool, and script demonstrations in the repository. It represents a simple course tracking database for educational institutions.
 
 # Deployment
 
