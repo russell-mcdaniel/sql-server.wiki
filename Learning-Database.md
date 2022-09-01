@@ -88,7 +88,7 @@ The list of entities that compose the Learning database.
 
 Considerations for the design of the database include:
 
-**Multi-tenancy.** The database is designed for multi-tenancy and each institution is a tenant. Tenant-based tables include the institution key as the first attribute in their keys to ensure query performance.
+**Multi-tenancy.** The database is designed for multi-tenancy where each institution is a tenant. Tenant-based tables include the institution key as the first attribute in their keys to ensure query performance.
 
 # Configuration
 
