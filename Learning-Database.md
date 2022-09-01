@@ -51,6 +51,9 @@ erDiagram
   Professor }o..o{ Course : "teaches"
   Course }|..|{ Classroom : "is taught in"
 
+  Institution ||--o{ Major : "offers"
+  Institution ||--o{ Minor : "offers"
+
   Major }|..|{ Course : "requires"
   Minor }|..|{ Course : "requires"
 
@@ -58,6 +61,8 @@ erDiagram
   TermSystem ||--|{ TermPeriod : "is segmented by"
   Term }|--|| TermSystem : "derives from"
   Term }|--|| TermPeriod : "takes place during"
+
+  Term }o..o{ Course: "offers"
 
   Student }o..o{ Major : "declares"
   Student }o..o{ Minor : "declares"
@@ -76,7 +81,7 @@ This section introduces relational entities (e.g. junction tables) that may not 
 |              | TermPeriod        | The segments of an academic year for a system (e.g. Spring or Fall). |
 |              |                   |              |
 | Organization |                   |              |
-|              | Institution       | A fully online institution may not have a campus or buildings.<br><br>**OPEN:** How should the model account for virtual classes? Or ignore this scenario for simplicity? |
+|              | Institution       | A fully online institution may not have a campus or buildings. How should the model account for virtual classes? Or ignore this scenario for simplicity? |
 |              | Campus            |              |
 |              | Building          |              |
 |              | Classroom         |              |
