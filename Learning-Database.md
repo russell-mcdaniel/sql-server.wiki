@@ -38,10 +38,13 @@ erDiagram
   Campus ||--|{ Building : "has"
   Building ||--|{ Classroom : "contains"
 
-  Institution ||--|{ Department : "establishes"
-  Department ||--o{ Professor : "employs"
-  Department ||--o{ Course : "provides"
+  Institution ||--o{ Department : "establishes"
+  Department ||--o{ Course : "offers"
 
+  Institution ||--o{ Professor : "employs"
+  Department }|..o{ Professor : "assigns"
+
+  Professor }o..o{ Course : "teaches"
   Course }|..|{ Classroom : "is taught in"
 
   Institution }|..|| TermSystem : "adopts"
