@@ -40,7 +40,7 @@ erDiagram
   Institution ||--|{ Department : "establishes"
   Department ||--o{ Course : "creates"
 
-  Institution ||--|| TermSystem : "adopts"
+  Institution }|--|| TermSystem : "adopts"
   TermSystem ||--|{ TermSystemPeriod : "is segmented by"
   Term }|--|| TermSystem : "derives from"
   Term }|--|| TermSystemPeriod : "takes place during"
