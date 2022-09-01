@@ -34,6 +34,8 @@ Once the SQL Server instance in Docker is up and running (see the repository REA
 
 This [ER diagram](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model) for the database is created using [Mermaid](https://mermaid-js.github.io/mermaid/) ([reference](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)).
 
+**NOTE:** The diagram rendering can be influenced by reordering the content in its definition.
+
 ```mermaid
 erDiagram
   Institution ||--o{ Campus : "owns"
@@ -59,11 +61,13 @@ erDiagram
 
   Student }o..o{ Major : "declares"
   Student }o..o{ Minor : "declares"
+
+  Student }o..o{ Course : "enrolls"
 ```
 
 ## Entities
 
-The list of entities that compose the Learning database. This section introduces relational entities (e.g. junction tables) that may not be present in the ER diagram.
+This section introduces relational entities (e.g. junction tables) that may not be present in the ER diagram.
 
 | Subject Area | Entity            | Description  |
 |--------------|-------------------|--------------|
