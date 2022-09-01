@@ -22,6 +22,10 @@ Once the SQL Server instance in Docker is up and running (see the repository REA
 
    Run `Publishing-Learning.ps1` to deploy the database.
 
+   Until SQL Server Database Projects in Visual Studio are updated to support SQL Server 2022, you may see this warning during deployment:
+
+   `The compatibility level of the target schema 160 is not supported, which may result in undefined behavior.`
+
    **NOTE:** The publishing script assumes that Visual Studio 2022 has been installed to the default location.
 
 # Diagram
