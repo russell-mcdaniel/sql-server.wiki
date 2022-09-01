@@ -32,7 +32,7 @@ Once the SQL Server instance in Docker is up and running (see the repository REA
 
 ## Diagram
 
-This is an [ER diagram](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model) for the database created using [Mermaid](https://mermaid-js.github.io/mermaid/) ([reference](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)).
+This [ER diagram](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model) for the database is created using [Mermaid](https://mermaid-js.github.io/mermaid/) ([reference](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)).
 
 ```mermaid
 erDiagram
