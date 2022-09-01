@@ -57,24 +57,38 @@ erDiagram
 
 The list of entities that compose the Learning database.
 
-| Subject Area | Entity       | Description  |
-|--------------|--------------|--------------|
-| Organization |              |              |
-|              | Institution  |              |
-|              | Campus       | A fully online institution may not have a campus or buildings. |
-|              | Building     |              |
-|              | Classroom    |              |
-|              | Department   |              |
-|              | Professor    |              |
-|              | TermSystem   | Specifies how the academic year is divided into terms such as semesters or quarters ([reference](https://en.wikipedia.org/wiki/Academic_term)). |
-|              | TermPeriod   | Time periods based on the specified system (e.g. Spring or Fall for semester-based systems). |
-|              | Term         | Identifies an instance of a term for an academic year (e.g. Fall 2022). |
-| Curriculum   |              |              |
-|              | Major        | The global catalog of majors. In an alternative model, these could be specific to institutions. |
-|              | Minor        | The global catalog of minors. In an alternative model, these could be specific to institutions. |
-|              | Course       | The catalog of courses offered by a department. |
-| Enrollment   |              |              |
-|              | Student      |              |
+| Subject Area | Entity            | Description  |
+|--------------|-------------------|--------------|
+| Core         |                   |              |
+|              | TermSystem        | The system used to segment an academic year ([reference](https://en.wikipedia.org/wiki/Academic_term)). |
+|              | TermSystemPeriod  | The segments of an academic year for a system (e.g. Spring or Fall). |
+|              |                   |              |
+| Organization |                   |              |
+|              | Institution       | A fully online institution may not have a campus or buildings. |
+|              | Campus            |              |
+|              | Building          |              |
+|              | Classroom         |              |
+|              | Department        |              |
+|              | Professor         |              |
+|              |                   |              |
+| Curriculum   |                   |              |
+|              | Course            | The catalog of courses offered by a department. |
+|              | Major             | The catalog of major programs per institution. |
+|              | MajorCourse       | The required courses to complete a major. |
+|              | Minor             | The catalog of minor programs per institution. |
+|              | MinorCourse       | The required courses to complete a minor. |
+|              |                   |              |
+| Enrollment   |                   |              |
+|              | Term              | Defines a term for an academic year (e.g. Fall 2022). |
+|              | CourseOffering    | A course that can be enrolled in for a particular term. |
+|              | Student           | Information about an individual student. |
+|              | StudentEnrollment | Represents the enrollment of a student in a course offering. |
+
+# Design
+
+Considerations for the design of the database include:
+
+**Multi-tenancy.** The database is designed for multi-tenancy and each institution is a tenant. Tenant-based tables include the institution key as the first attribute in their keys to ensure query performance.
 
 # Configuration
 
