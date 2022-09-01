@@ -36,14 +36,18 @@ This is an [ER diagram](https://en.wikipedia.org/wiki/Entity%E2%80%93relationshi
 erDiagram
   Institution ||--o{ Campus : "owns"
   Campus ||--|{ Building : "has"
+  Building ||--|{ Classroom : "contains"
 
   Institution ||--|{ Department : "establishes"
-  Department ||--o{ Course : "creates"
+  Department ||--o{ Professor : "employs"
+  Department ||--o{ Course : "provides"
+
+  Course }|..|{ Classroom : "is taught in"
 
   Institution }|..|| TermSystem : "adopts"
-  TermSystem ||--|{ TermSystemPeriod : "is segmented by"
+  TermSystem ||--|{ TermPeriod : "is segmented by"
   Term }|--|| TermSystem : "derives from"
-  Term }|--|| TermSystemPeriod : "takes place during"
+  Term }|--|| TermPeriod : "takes place during"
 ```
 
 # Entities
@@ -54,7 +58,7 @@ The list of entities that compose the Learning database.
 |--------------|-------------------|--------------|
 | Core         |                   |              |
 |              | TermSystem        | The system used to segment an academic year ([reference](https://en.wikipedia.org/wiki/Academic_term)). |
-|              | TermSystemPeriod  | The segments of an academic year for a system (e.g. Spring or Fall). |
+|              | TermPeriod        | The segments of an academic year for a system (e.g. Spring or Fall). |
 |              |                   |              |
 | Organization |                   |              |
 |              | Institution       | A fully online institution may not have a campus or buildings. |
