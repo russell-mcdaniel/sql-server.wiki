@@ -2,6 +2,26 @@
 
 The Learning database is the base artifact for most feature, tool, and script demonstrations in the repository. It represents a simple course tracking database for an educational institution.
 
+# Deployment
+
+Once the SQL Server instance in Docker is up and running (see the repository README), you can deploy the database.
+
+1. **Create a password file.**
+
+   In the database project directory, create a text file named `Publish-Learning-Password-Sa.txt`. In this file, include the password used to initialize the `sa` account for the SQL Server instance in Docker. This provides the credentials for the database publishing script.
+
+   This file is included in the `.gitignore` file so that it is not inadvertently committed to the repository.
+
+1. **Build the database.**
+
+   Open the Learning solution in Visual Studio and build the solution.
+
+1. **Publish the database.**
+
+   Open a PowerShell command prompt and change to the database project directory.
+
+   Run `Publishing-Learning.ps1` to deploy the database.
+
 # Diagram
 
 This is an [ER diagram](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model) for the database created using [Mermaid](https://mermaid-js.github.io/mermaid/) ([reference](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)).
