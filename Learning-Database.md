@@ -43,12 +43,12 @@ erDiagram
   Institution ||--|| TermSystem : "adopts"
   TermSystem }|--|{ TermPeriod : "defines"
   Term }|--|| TermSystem : "derives from"
-  Term }|--|| TermPeriod : "takes place during"
+  Term }|--|| TermSystemPeriod : "takes place during"
 
   Term {
     uuid TermKey PK
     uuid TermSystemKey FK
-    uuid TermPeriodKey FK
+    uuid TermSystemPeriodKey FK
     int Year
   }
 ```
