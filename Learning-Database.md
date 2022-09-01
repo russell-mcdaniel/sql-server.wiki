@@ -22,6 +22,8 @@ Once the SQL Server instance in Docker is up and running (see the repository REA
 
    Run `Publishing-Learning.ps1` to deploy the database.
 
+   **NOTE:** The publishing script assumes that Visual Studio 2022 has been installed to the default location.
+
 # Diagram
 
 This is an [ER diagram](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model) for the database created using [Mermaid](https://mermaid-js.github.io/mermaid/) ([reference](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)).
