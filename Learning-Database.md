@@ -62,7 +62,7 @@ erDiagram
   Term }|--|| TermSystem : "derives from"
   Term }|--|| TermPeriod : "takes place during"
 
-  Term }o..o{ Course: "offers"
+  Course }o..o{ Term : "is offered during"
 
   Student }o..o{ Major : "declares"
   Student }o..o{ Minor : "declares"
