@@ -56,11 +56,14 @@ erDiagram
   TermSystem ||--|{ TermPeriod : "is segmented by"
   Term }|--|| TermSystem : "derives from"
   Term }|--|| TermPeriod : "takes place during"
+
+  Student }o..o{ Major : "declares"
+  Student }o..o{ Minor : "declares"
 ```
 
 ## Entities
 
-The list of entities that compose the Learning database.
+The list of entities that compose the Learning database. This section introduces relational entities (e.g. junction tables) that may not be present in the ER diagram.
 
 | Subject Area | Entity            | Description  |
 |--------------|-------------------|--------------|
@@ -99,7 +102,7 @@ Considerations for the design of the database include:
 
  * The model could include Degree and Degree Type.
 
- * The model could include a Program that acts as a supertype for Majors and Minors. This would increase the flexibility of the model to support more program types.
+ * The model could include a Program that acts as a supertype for Majors and Minors. This would increase the flexibility of the model to support more program types. However, majors and minors are fundamental, well-understood elements of the university education system and are thus considered first-class concepts in this model.
 
 # Configuration
 
