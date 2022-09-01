@@ -41,7 +41,7 @@ erDiagram
   Department ||--o{ Course : "creates"
 
   Institution ||--|| TermSystem : "adopts"
-  TermSystem }|--|{ TermPeriod : "defines"
+  TermSystem }|--|{ TermSystemPeriod : "defines"
   Term }|--|| TermSystem : "derives from"
   Term }|--|| TermSystemPeriod : "takes place during"
 
