@@ -100,7 +100,9 @@ This section introduces relational entities (e.g. junction tables) that may not 
 
 Considerations for the design of the database include:
 
-**Multi-tenancy.** The database is designed for multi-tenancy where each institution is a tenant. Tenant-based tables include the institution key as the first attribute in their keys to ensure query performance.
+**Multi-tenancy.** The database is designed for multi-tenancy where each institution is a tenant.
+
+ * Regardless of the relationship type (identifying or non-identifying), institution-specific entities include the institution key in their primary key to improve query performance.
 
 **Design alternatives.** There are often multiple design options to solve a problem and determining the "best" one is a matter of context and tradeoffs. Some possible alternatives in this model:
 
