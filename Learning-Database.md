@@ -34,16 +34,16 @@ This is an [ER diagram](https://en.wikipedia.org/wiki/Entity%E2%80%93relationshi
 
 ```mermaid
 erDiagram
-  Institution ||--o{ Campus : "has"
+  Institution ||--o{ Campus : "owns"
   Campus ||--|{ Building : "has"
 
-  Institution ||--|{ Department : "has"
-  Department ||--o{ Course : "has"
+  Institution ||--|{ Department : "establishes"
+  Department ||--o{ Course : "creates"
 
   Institution ||--|| TermSystem : "adopts"
   TermSystem }|--|{ TermPeriod : "defines"
-  Term }|--|| TermSystem : "has"
-  Term }|--|| TermPeriod : "has"
+  Term }|--|| TermSystem : "derives from"
+  Term }|--|| TermPeriod : "takes place during"
 
   Term {
     uuid TermKey PK
@@ -57,21 +57,24 @@ erDiagram
 
 The list of entities that compose the Learning database.
 
-| Entity       | Description  |
-|--------------|--------------|
-| Institution  |              |
-| Campus       | A fully online institution may not have a campus or buildings. |
-| Building     |              |
-| Classroom    |              |
-| Department   |              |
-| Professor    |              |
-| Course       |              |
-| Term         | Identifies an instance of a term for an academic year (e.g. Fall 2022). |
-| TermPeriod   | Based on the specified system (e.g. Spring or Fall for semester-based systems). |
-| TermSystem   | Specifies how the academic year is divided into terms such as semesters or quarters ([reference](https://en.wikipedia.org/wiki/Academic_term)). |
-| Student      |              |
-| Major        |              |
-| Minor        |              |
+| Subject Area | Entity       | Description  |
+|--------------|--------------|--------------|
+| Organization |              |              |
+|              | Institution  |              |
+|              | Campus       | A fully online institution may not have a campus or buildings. |
+|              | Building     |              |
+|              | Classroom    |              |
+|              | Department   |              |
+|              | Professor    |              |
+|              | TermSystem   | Specifies how the academic year is divided into terms such as semesters or quarters ([reference](https://en.wikipedia.org/wiki/Academic_term)). |
+|              | TermPeriod   | Time periods based on the specified system (e.g. Spring or Fall for semester-based systems). |
+|              | Term         | Identifies an instance of a term for an academic year (e.g. Fall 2022). |
+| Curriculum   |              |              |
+|              | Major        | The global catalog of majors. In an alternative model, these could be specific to institutions. |
+|              | Minor        | The global catalog of minors. In an alternative model, these could be specific to institutions. |
+|              | Course       | The catalog of courses offered by a department. |
+| Enrollment   |              |              |
+|              | Student      |              |
 
 # Configuration
 
