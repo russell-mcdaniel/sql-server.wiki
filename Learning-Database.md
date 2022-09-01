@@ -49,6 +49,9 @@ erDiagram
   Professor }o..o{ Course : "teaches"
   Course }|..|{ Classroom : "is taught in"
 
+  Major }|..|{ Course : "requires"
+  Minor }|..|{ Course : "requires"
+
   Institution }|..|| TermSystem : "adopts"
   TermSystem ||--|{ TermPeriod : "is segmented by"
   Term }|--|| TermSystem : "derives from"
@@ -91,6 +94,12 @@ The list of entities that compose the Learning database.
 Considerations for the design of the database include:
 
 **Multi-tenancy.** The database is designed for multi-tenancy where each institution is a tenant. Tenant-based tables include the institution key as the first attribute in their keys to ensure query performance.
+
+**Design alternatives.** There are often multiple design options to solve a problem and determining the "best" one is a matter of context and tradeoffs. Some possible alternatives in this model:
+
+ * The model could include Degree and Degree Type.
+
+ * The model could include a Program that acts as a supertype for Majors and Minors. This would increase the flexibility of the model to support more program types.
 
 # Configuration
 
