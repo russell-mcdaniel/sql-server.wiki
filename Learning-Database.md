@@ -111,7 +111,7 @@ Considerations for the design of the database include:
 
  * Regardless of the relationship type (identifying or non-identifying), institution-specific entities include the institution key in their primary key to improve query performance.
 
-**Design alternatives.** There are often multiple design options to solve a problem and determining the "best" one is a matter of context and tradeoffs. Some possible alternatives in this model:
+**Design alternatives.** There are often multiple design options to solve a problem and determining the "best" one is a matter of context and tradeoffs. Some possible additions or alternatives to this model:
 
  * The model could include Degree and Degree Type.
 
