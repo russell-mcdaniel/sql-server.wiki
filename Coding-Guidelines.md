@@ -8,24 +8,24 @@ The written style of the guidelines follows the conventions established by the F
 
 # Expression Standardization
 
-> **NOTE**: This guidance applies only for databases deployed using DACPACs.
+> **NOTE**: This topic applies only for databases deployed using DACPACs.
 
-Be aware of how expression standardization during schema comparison can yield false positives that trigger unnecessary schema updates. This is critical to monitor because it can result in an upgrade performing thousands of unnecessary operations.
+The way expressions are coded in certain DDL clauses can cause schema comparisons to yield false positives that trigger unnecessary updates. It is important to pay attention to this to avoid upgrades performing numerous unnecessary operations.
 
 * [SSDT Drop and Recreate Tables when nothing has changed](https://dba.stackexchange.com/questions/215037/ssdt-drop-and-recreate-tables-when-nothing-has-changed)
 * [SSDT problems: Deploying the Same Change Over and Over](https://joshthecoder.com/2018/07/12/ssdt-problems-deploying-the-same-change-over-and-over.html)
 * [SSDT generated script drops and re-adds default and check constraints every time](https://social.msdn.microsoft.com/Forums/en-US/e3f4fd52-5467-4ab9-90d4-95f1b78bb2a4/ssdt-generated-script-drops-and-readds-default-and-check-constraints-every-time)
 * [Deployment script always re-create constraints and indexes](https://dba.stackexchange.com/questions/91644/deployment-script-always-re-create-constraints-and-indexes)
 
-Several of the coding style guidelines below are designed to mitigate this effect. These are called out in sections titled, "Expression Standardization".
+Coding guidelines labelled "Expression Standardization" help to mitigate this effect.
 
-Constraints
+# Constraints
 
 Check
 
 Expression Standardization
 
-Indexes
+# Indexes
 
 Filters
 
