@@ -92,9 +92,9 @@ This list introduces relational entities (e.g. junction tables) that are not pre
 |              |                   |              |
 | Curriculum   |                   |              |
 |              | Course            | The catalog of courses offered by a department. |
-|              | Major             | The catalog of major programs per institution. |
+|              | Major             | The catalog of major programs offered by an institution. |
 |              | MajorCourse       | The courses required to complete a major. |
-|              | Minor             | The catalog of minor programs per institution. |
+|              | Minor             | The catalog of minor programs offered by an institution. |
 |              | MinorCourse       | The courses required to complete a minor. |
 |              |                   |              |
 | Enrollment   |                   |              |
