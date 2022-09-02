@@ -31,16 +31,15 @@ Expression Standardization
 * Do quote data type names (surround with brackets).
 * Do use CONVERT instead of CAST.
 * Do not use spaces in separate code and operators. Spaces can remain in strings.
-* Do capitalize keywords and functions like the code generator. Capitalization is not consistent across functions. Run the schema comparison tool to see the capitalization that must be used in each case.
-  * Known : `CONVERT` | `right`
+* Do capitalize data types, keywords, and functions like the generated code. Capitalization is not consistent across objects. Run the schema comparison tool to see the capitalization that must be used in each case.
 
-Example Expression - Original:
+Expression - Original:
 
 ```sql
 CAST(N'F' + RIGHT(N'00' + CAST(FloorNumber AS nvarchar(2)), 2) + N'-R' + RIGHT(N'000' + CAST(RoomNumber AS nvarchar(3)), 3) AS nchar(8))
 ```
 
-Example Expression - Required:
+Expression - Required:
 
 ```sql
 (CONVERT([nchar](8),((N'F'+right(N'00'+CONVERT([nvarchar](2),[FloorNumber]),(2)))+N'-R')+right(N'000'+CONVERT([nvarchar](3),[RoomNumber]),(3))))
