@@ -17,7 +17,34 @@ The way expressions are coded in certain DDL clauses can cause schema comparison
 * [SSDT generated script drops and re-adds default and check constraints every time](https://social.msdn.microsoft.com/Forums/en-US/e3f4fd52-5467-4ab9-90d4-95f1b78bb2a4/ssdt-generated-script-drops-and-readds-default-and-check-constraints-every-time)
 * [Deployment script always re-create constraints and indexes](https://dba.stackexchange.com/questions/91644/deployment-script-always-re-create-constraints-and-indexes)
 
-Coding guidelines labelled "Expression Standardization" help to mitigate this effect.
+Guidelines in sections labelled "Expression Standardization" are provided to prevent this behavior.
+
+# Tables
+
+Computed Columns
+
+Expression Standardization
+
+* Do place expression on a single line surrounded by parentheses.
+* Do surround numeric constants with parentheses.
+* Do quote attribute names (surround with brackets).
+* Do quote data type names (surround with brackets).
+* Do use CONVERT instead of CAST.
+* Do not use spaces in separate code and operators. Spaces can remain in strings.
+* Do capitalize keywords and functions like the code generator. Capitalization is not consistent across functions. Run the schema comparison tool to see the capitalization that must be used in each case.
+  * Known : `CONVERT` | `right`
+
+Example Expression - Original:
+
+```sql
+CAST(N'F' + RIGHT(N'00' + CAST(FloorNumber AS nvarchar(2)), 2) + N'-R' + RIGHT(N'000' + CAST(RoomNumber AS nvarchar(3)), 3) AS nchar(8))
+```
+
+Example Expression - Required:
+
+```sql
+(CONVERT([nchar](8),((N'F'+right(N'00'+CONVERT([nvarchar](2),[FloorNumber]),(2)))+N'-R')+right(N'000'+CONVERT([nvarchar](3),[RoomNumber]),(3))))
+```
 
 # Constraints
 
