@@ -96,10 +96,10 @@ This section introduces relational entities (e.g. junction tables) that may not 
 |              | MinorCourse       | The courses required to complete a minor. |
 |              |                   |              |
 | Enrollment   |                   |              |
+|              | Student           | Information about an individual student. |
 |              | Term              | Defines a term for an academic year (e.g. Fall 2022). |
 |              | CourseOffering    | A course that can be enrolled in for a particular term. |
-|              | Student           | Information about an individual student. |
-|              | StudentEnrollment | Represents the enrollment of a student in a course offering. |
+|              | CourseEnrollment  | Represents the enrollment of a student in a course offering. |
 
 ## Considerations
 
