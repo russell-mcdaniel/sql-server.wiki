@@ -10,7 +10,7 @@ The written style of the guidelines follows the conventions established by the F
 
 > **NOTE**: This topic applies only for databases deployed using DACPACs.
 
-The way expressions are coded in certain DDL clauses can cause schema comparisons to yield false positives that trigger unnecessary updates. It is important to pay attention to this to avoid upgrades performing numerous unnecessary operations.
+The way expressions are coded in certain DDL can cause schema comparisons to yield false positives that trigger unnecessary updates. It is important to pay attention to this to avoid upgrades performing numerous unnecessary operations.
 
 * [SSDT Drop and Recreate Tables when nothing has changed](https://dba.stackexchange.com/questions/215037/ssdt-drop-and-recreate-tables-when-nothing-has-changed)
 * [SSDT problems: Deploying the Same Change Over and Over](https://joshthecoder.com/2018/07/12/ssdt-problems-deploying-the-same-change-over-and-over.html)
@@ -50,6 +50,24 @@ Expression (Generated):
 Check
 
 Expression Standardization
+
+* Do place expression on a single line surrounded by parentheses.
+* Do surround numeric constants with parentheses.
+* Do quote attribute names (surround with brackets).
+* Do not use spaces in separate values and operators.
+* Do capitalize data types, keywords, and functions like the generated code. Capitalization is not consistent across objects. Run the schema comparison tool to see the capitalization that must be used in each case.
+
+Expression (Original):
+
+```sql
+CHECK (FloorNumber > 0 AND FloorNumber < 100)
+```
+
+Expression (Generated):
+
+```sql
+CHECK ([FloorNumber]>(0) AND [FloorNumber]<(100))
+```
 
 # Indexes
 
