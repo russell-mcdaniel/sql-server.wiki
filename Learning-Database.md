@@ -74,7 +74,7 @@ erDiagram
 
 ## Entities
 
-This section introduces relational entities (e.g. junction tables) that are not present in the ER diagram.
+This list introduces relational entities (e.g. junction tables) that are not present in the ER diagram.
 
 | Subject Area | Entity            | Description  |
 |--------------|-------------------|--------------|
