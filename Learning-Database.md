@@ -32,7 +32,9 @@ Once the SQL Server instance in Docker is up and running (see the repository REA
 
 ## Diagram
 
-This [ER diagram](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model) for the database is created using [Mermaid](https://mermaid-js.github.io/mermaid/) ([reference](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)). Solid lines are identifying relationships. Dotted lines are non-identifying relationships.
+This [ER diagram](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model) for the database is created using [Mermaid](https://mermaid-js.github.io/mermaid/) ([reference](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)).
+
+* Solid lines are identifying relationships. Dotted lines are non-identifying relationships.
 
 **NOTE:** The diagram rendering can be influenced by reordering the content in its definition.
 
@@ -114,6 +116,8 @@ Considerations for the design of the database include:
  * The model could include Degree and Degree Type.
 
  * The model could include a Program that acts as a supertype for Majors and Minors. This would increase the flexibility of the model to support more program types. However, majors and minors are fundamental, well-understood elements of the university education system and are thus considered first-class concepts in this model.
+
+ * In some institutions, different schools or departments use different term systems. In this model, the term system is chosen at the institution level for simplicity.
 
 # Configuration
 
