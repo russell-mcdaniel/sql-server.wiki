@@ -81,12 +81,12 @@ This section introduces relational entities (e.g. junction tables) that may not 
 |              | TermPeriod        | The segments of an academic year for a system (e.g. Spring or Fall). |
 |              |                   |              |
 | Organization |                   |              |
-|              | Institution       | A fully online institution may not have a campus or buildings. How should the model account for virtual classes? Or ignore this scenario for simplicity? |
-|              | Campus            |              |
-|              | Building          |              |
-|              | Classroom         |              |
-|              | Department        |              |
-|              | Professor         |              |
+|              | Institution       | The top-level organization. |
+|              | Campus            | A physical location for buildings owned by an institution. |
+|              | Building          | A structure on a campus that contains classrooms and/or offices. |
+|              | Classroom         | A room in a building in which course instruction is provided. |
+|              | Department        | A sub-organization focused on a particular area of knowledge. |
+|              | Professor         | A person that guides students through course material. |
 |              |                   |              |
 | Curriculum   |                   |              |
 |              | Course            | The catalog of courses offered by a department. |
@@ -96,9 +96,9 @@ This section introduces relational entities (e.g. junction tables) that may not 
 |              | MinorCourse       | The courses required to complete a minor. |
 |              |                   |              |
 | Enrollment   |                   |              |
-|              | Student           | Information about an individual student. |
+|              | Student           | A person that enrolls in course offerings. |
 |              | Term              | Defines a term for an academic year (e.g. Fall 2022). |
-|              | CourseOffering    | A course that can be enrolled in for a particular term. |
+|              | CourseOffering    | A course that is offered for a particular term. |
 |              | CourseEnrollment  | Represents the enrollment of a student in a course offering. |
 
 ## Considerations
