@@ -33,13 +33,13 @@ Expression Standardization
 * Do not use spaces in separate code and operators. Spaces can remain in strings.
 * Do capitalize data types, keywords, and functions like the generated code. Capitalization is not consistent across objects. Run the schema comparison tool to see the capitalization that must be used in each case.
 
-Expression - Original:
+Expression (Original):
 
 ```sql
 CAST(N'F' + RIGHT(N'00' + CAST(FloorNumber AS nvarchar(2)), 2) + N'-R' + RIGHT(N'000' + CAST(RoomNumber AS nvarchar(3)), 3) AS nchar(8))
 ```
 
-Expression - Required:
+Expression (Generated):
 
 ```sql
 (CONVERT([nchar](8),((N'F'+right(N'00'+CONVERT([nvarchar](2),[FloorNumber]),(2)))+N'-R')+right(N'000'+CONVERT([nvarchar](3),[RoomNumber]),(3))))
