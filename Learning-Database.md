@@ -112,7 +112,7 @@ Considerations for the design of the database include:
 
  * Regardless of the relationship type (identifying or non-identifying), institution-specific entities include the institution key in their primary key to improve query performance.
 
-**Generated name lengths.** Generated names (entities, locations, persons) are clamped at 40 for uniformity and simplicity.
+**Generated name lengths.** Name generators in Bogus do not have a specified maximum for length, so these names are clamped at 40 to cover most cases in a simple and uniform manner (locations, persons). Other entities that derive their names in deterministic ways have different lengths.
 
 **Design alternatives.** There are often multiple design options to solve a problem and determining the "best" one is a matter of context and tradeoffs. Some possible additions or alternatives to this model:
 
