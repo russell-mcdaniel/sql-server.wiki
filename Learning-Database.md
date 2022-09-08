@@ -88,9 +88,9 @@ This list introduces relational entities (e.g. junction tables) that are not pre
 |              | ProgramCourse     | The courses required to complete a program. |
 |              |                   |              |
 | Enrollment   |                   |              |
-|              | Term              | Defines a term for an academic year (e.g. Fall 2022). |
 |              | Student           | A person that enrolls in course offerings. |
 |              | StudentProgram    | A student's declared program(s) (major, minor). |
+|              | Term              | Defines a term for an academic year (e.g. Fall 2022). |
 |              | CourseOffering    | A course that is offered during a particular term. |
 |              | CourseEnrollment  | Represents the enrollment of a student in a course offering. |
 
