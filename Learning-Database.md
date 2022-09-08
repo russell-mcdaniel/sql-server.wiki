@@ -40,36 +40,36 @@ This [ER diagram](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_mode
 
 ```mermaid
 erDiagram
+  TermSystem ||--|{ TermPeriod : "is segmented by"
+  Institution }|..|| TermSystem : "adopts"
+
   Institution ||--o{ Campus : "owns"
   Campus ||--|{ Building : "has"
   Building ||--|{ Classroom : "contains"
 
   Institution ||--o{ Department : "establishes"
-  Department ||--o{ Course : "offers"
-
   Institution ||--o{ Professor : "employs"
   Department }|..o{ Professor : "directs"
 
-  Professor }o..o{ Course : "teaches"
-  Course }|..|{ Classroom : "is taught in"
+  Department ||--o{ Course : "offers"
 
   Institution ||--o{ Major : "offers"
-  Institution ||--o{ Minor : "offers"
-
   Major }|..|{ Course : "requires"
+
+  Institution ||--o{ Minor : "offers"
   Minor }|..|{ Course : "requires"
 
-  Institution }|..|| TermSystem : "adopts"
-  TermSystem ||--|{ TermPeriod : "is segmented by"
+  Student }o..o{ Major : "declares"
+  Student }o..o{ Minor : "declares"
+
+  Course }|..|{ Classroom : "is taught in"
+  Professor }o..o{ Course : "teaches"
+
   Term }|--|| TermSystem : "derives from"
   Term }|--|| TermPeriod : "takes place during"
 
   Institution ||--o{ Term : "schedules"
   Course }o..o{ Term : "is offered during"
-
-  Student }o..o{ Major : "declares"
-  Student }o..o{ Minor : "declares"
-
   Student }o..o{ Course : "enrolls in"
 ```
 
