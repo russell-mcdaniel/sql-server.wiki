@@ -71,28 +71,28 @@ erDiagram
 
 This list introduces relational entities (e.g. junction tables) that are not present in the ER diagram.
 
-| Subject Area | Entity            | Description  |
-|--------------|-------------------|--------------|
-|              |                   |              |
-| Organization |                   |              |
-|              | Institution       | The top-level organization. |
-|              | Campus            | A physical location for buildings owned by an institution. |
-|              | Building          | A structure on a campus that contains classrooms and/or offices. |
-|              | Classroom         | A room in a building in which course instruction is provided. |
-|              | Department        | A sub-organization focused on a particular area of knowledge. |
-|              | Professor         | A person that guides students through course material. |
-|              |                   |              |
-| Curriculum   |                   |              |
-|              | Course            | The catalog of courses offered by a department. |
-|              | Program           | The catalog of programs (major, minor) offered by an institution. |
-|              | ProgramCourse     | The courses required to complete a program. |
-|              |                   |              |
-| Enrollment   |                   |              |
-|              | Student           | A person that enrolls in course offerings. |
-|              | StudentProgram    | A student's declared program(s) (major, minor). |
-|              | Term              | Defines a term for an academic year (e.g. Fall 2022). |
-|              | CourseOffering    | A course that is offered during a particular term. |
-|              | CourseEnrollment  | Represents the enrollment of a student in a course offering. |
+| Subject Area | Entity                    | Description  |
+|--------------|---------------------------|--------------|
+|              |                           |              |
+| Organization |                           |              |
+|              | Institution               | The top-level organization. |
+|              | Campus                    | A physical location for buildings owned by an institution. |
+|              | Building                  | A structure on a campus that contains classrooms and/or offices. |
+|              | Classroom                 | A room in a building in which course instruction is provided. |
+|              | Department                | A sub-organization focused on a particular area of knowledge. |
+|              | Professor                 | A person that guides students through course material. |
+|              |                           |              |
+| Curriculum   |                           |              |
+|              | Course                    | The catalog of courses offered by a department. |
+|              | Program                   | The catalog of programs (major, minor) offered by an institution. |
+|              | ProgramCourse             | The courses required to complete a program. |
+|              |                           |              |
+| Enrollment   |                           |              |
+|              | Student                   | A person that enrolls in course offerings. |
+|              | StudentProgram            | A student's declared program(s) (major, minor). |
+|              | Term                      | Defines a term for an academic year (e.g. Fall 2022). |
+|              | CourseOffering            | A course that is offered during a particular term. |
+|              | CourseOfferingEnrollment  | Represents the enrollment of a student in a course offering. |
 
 ## Design Notes
 
