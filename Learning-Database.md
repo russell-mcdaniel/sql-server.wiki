@@ -49,11 +49,9 @@ erDiagram
   Department ||--o{ Professor : "directs"
 
   Department ||--o{ Course : "offers"
-  Professor }o..o{ Course : "teaches"
-  Course }|..|{ Classroom : "is taught in"
 
-  Institution ||--o{ Major : "offers"
-  Institution ||--o{ Minor : "offers"
+  Department ||--o{ Major : "offers"
+  Department ||--o{ Minor : "offers"
 
   Major }|..|{ Course : "requires"
   Minor }|..|{ Course : "requires"
@@ -61,14 +59,12 @@ erDiagram
   Student }o..o{ Major : "declares"
   Student }o..o{ Minor : "declares"
 
-  Institution }|..|| TermSystem : "adopts"
-  TermSystem ||--|{ TermPeriod : "is segmented by"
-  Term }|--|| TermSystem : "derives from"
-  Term }|--|| TermPeriod : "takes place during"
-
   Institution ||--o{ Term : "schedules"
-  Course }o..o{ Term : "is offered during"
+  Course }o..o{ Term : "is offered for"
   Student }o..o{ Course : "enrolls in"
+
+  Professor }o..o{ Course : "teaches"
+  Course }|..|{ Classroom : "is taught in"
 ```
 
 ## Entities
@@ -108,17 +104,24 @@ Considerations for the design of the database include:
 
 **Multi-tenancy.** The database is designed for multi-tenancy where each institution is a tenant.
 
- * Regardless of the relationship type (identifying or non-identifying), institution-specific entities include the institution key in their primary key to improve query performance.
+* Regardless of the relationship type (identifying or non-identifying), institution-specific entities include the institution key in their primary key to improve query performance.
 
 **Generated name lengths.** Name generators in Bogus do not have a specified maximum for length, so these names are clamped at 40 to cover most cases in a simple and uniform manner (locations, persons). Other entities that derive their names in deterministic ways have different lengths.
 
 **Design alternatives.** There are often multiple design options to solve a problem and determining the "best" one is a matter of context and tradeoffs. Some possible additions or alternatives to this model:
 
- * The model could include Degree and Degree Type.
+* The model could include Degree and Degree Type.
 
- * The model could include a Program that acts as a supertype for Majors and Minors. This would increase the flexibility of the model to support more program types. However, majors and minors are fundamental, well-understood elements of the university education system and are thus considered first-class concepts in this model.
+* The model could include a Program that acts as a supertype for Majors and Minors. This would increase the flexibility of the model to support more program types. However, majors and minors are fundamental, well-understood elements of the university education system and are thus considered first-class concepts in this model.
 
- * In some institutions, different schools or departments use different term systems. In this model, the term system is chosen at the institution level for simplicity.
+* In some institutions, different schools or departments use different term systems. In this model, the term system is chosen at the institution level for simplicity.
+
+**References.** Some general information on the subject area:
+
+* https://en.wikipedia.org/wiki/Academic_department
+* https://en.wikipedia.org/wiki/Academic_discipline
+* https://en.wikipedia.org/wiki/Academic_major | https://en.wikipedia.org/wiki/Academic_minor
+* https://en.wikipedia.org/wiki/Academic_term
 
 # Configuration
 
