@@ -43,32 +43,31 @@ erDiagram
   TermSystem ||--|{ TermPeriod : "is segmented by"
   Institution }|..|| TermSystem : "adopts"
 
+  Term }|--|| TermSystem : "derives from"
+  Term }|--|| TermPeriod : "takes place during"
+  Institution ||--o{ Term : "schedules"
+
   Institution ||--o{ Campus : "owns"
   Campus ||--|{ Building : "has"
   Building ||--|{ Classroom : "contains"
 
   Institution ||--o{ Department : "establishes"
   Institution ||--o{ Professor : "employs"
-  Department }|..o{ Professor : "directs"
+  Department ||--o{ Professor : "directs"
 
   Department ||--o{ Course : "offers"
+  Professor }o..o{ Course : "teaches"
+  Course }|..|{ Classroom : "is taught in"
 
   Institution ||--o{ Major : "offers"
-  Major }|..|{ Course : "requires"
-
   Institution ||--o{ Minor : "offers"
+
+  Major }|..|{ Course : "requires"
   Minor }|..|{ Course : "requires"
 
   Student }o..o{ Major : "declares"
   Student }o..o{ Minor : "declares"
 
-  Course }|..|{ Classroom : "is taught in"
-  Professor }o..o{ Course : "teaches"
-
-  Term }|--|| TermSystem : "derives from"
-  Term }|--|| TermPeriod : "takes place during"
-
-  Institution ||--o{ Term : "schedules"
   Course }o..o{ Term : "is offered during"
   Student }o..o{ Course : "enrolls in"
 ```
