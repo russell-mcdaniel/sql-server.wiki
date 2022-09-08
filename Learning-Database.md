@@ -70,7 +70,7 @@ erDiagram
   Student }o..o{ Major : "declares"
   Student }o..o{ Minor : "declares"
 
-  Student }o..o{ Course : "enrolls"
+  Student }o..o{ Course : "enrolls in"
 ```
 
 ## Entities
