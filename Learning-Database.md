@@ -73,10 +73,6 @@ This list introduces relational entities (e.g. junction tables) that are not pre
 
 | Subject Area | Entity            | Description  |
 |--------------|-------------------|--------------|
-| Core         |                   |              |
-|              | TermSystem        | The system used to segment an academic year ([reference](https://en.wikipedia.org/wiki/Academic_term)). |
-|              | TermPeriod        | The segments of an academic year for a system (e.g. Spring or Fall). |
-|              |                   |              |
 | Organization |                   |              |
 |              | Institution       | The top-level organization. |
 |              | Campus            | A physical location for buildings owned by an institution. |
