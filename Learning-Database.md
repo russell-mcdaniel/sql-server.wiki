@@ -49,22 +49,20 @@ erDiagram
   Department ||--o{ Professor : "directs"
 
   Department ||--o{ Course : "offers"
+  Department ||--o{ Program : "offers major"
+  Department ||--o{ Program : "offers minor"
 
-  Department ||--o{ Major : "offers"
-  Department ||--o{ Minor : "offers"
+  Program }|..|{ Course : "requires"
 
-  Major }|..|{ Course : "requires"
-  Minor }|..|{ Course : "requires"
-
-  Student }o..o{ Major : "declares"
-  Student }o..o{ Minor : "declares"
+  Professor }o..o{ Course : "teaches"
+  Course }|..|{ Classroom : "is taught in"
 
   Institution ||--o{ Term : "schedules"
   Course }o..o{ Term : "is offered for"
   Student }o..o{ Course : "enrolls in"
 
-  Professor }o..o{ Course : "teaches"
-  Course }|..|{ Classroom : "is taught in"
+  Student }o..o{ Program : "declares major"
+  Student }o..o{ Program : "declares minor"
 ```
 
 ## Entities
@@ -84,10 +82,8 @@ This list introduces relational entities (e.g. junction tables) that are not pre
 |              |                   |              |
 | Curriculum   |                   |              |
 |              | Course            | The catalog of courses offered by a department. |
-|              | Major             | The catalog of major programs offered by an institution. |
-|              | MajorCourse       | The courses required to complete a major. |
-|              | Minor             | The catalog of minor programs offered by an institution. |
-|              | MinorCourse       | The courses required to complete a minor. |
+|              | Program           | The catalog of programs (major, minor) offered by an institution. |
+|              | ProgramCourse     | The courses required to complete a program. |
 |              |                   |              |
 | Enrollment   |                   |              |
 |              | Student           | A person that enrolls in course offerings. |
@@ -109,7 +105,8 @@ Considerations for the design of the database include:
 
 * The model could include Degree and Degree Type.
 
-* The model could include a Program that acts as a supertype for Majors and Minors. This would increase the flexibility of the model to support more program types. However, majors and minors are fundamental, well-understood elements of the university education system and are thus considered first-class concepts in this model.
+* Consider a Program entity that generalizes the major and minor concepts. This would enable the model to support more program types. ~~Because majors and minors are fundamental, well-understood elements of the university education system, they are explicitly modeled.~~
+  * The generalized approach has been adopted.
 
 * In some institutions, different schools or departments use different term systems (quarter, semester, etc.). In this model, only the semester system is used for simplicity.
 
