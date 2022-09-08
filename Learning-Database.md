@@ -73,6 +73,7 @@ This list introduces relational entities (e.g. junction tables) that are not pre
 
 | Subject Area | Entity            | Description  |
 |--------------|-------------------|--------------|
+|              |                   |              |
 | Organization |                   |              |
 |              | Institution       | The top-level organization. |
 |              | Campus            | A physical location for buildings owned by an institution. |
@@ -110,7 +111,7 @@ Considerations for the design of the database include:
 
 * The model could include a Program that acts as a supertype for Majors and Minors. This would increase the flexibility of the model to support more program types. However, majors and minors are fundamental, well-understood elements of the university education system and are thus considered first-class concepts in this model.
 
-* In some institutions, different schools or departments use different term systems. In this model, the term system is chosen at the institution level for simplicity.
+* In some institutions, different schools or departments use different term systems (quarter, semester, etc.). In this model, only the semester system is used for simplicity.
 
 **References.** Some general information on the subject area:
 
