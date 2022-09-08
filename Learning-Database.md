@@ -48,7 +48,7 @@ erDiagram
   Department ||--o{ Course : "offers"
 
   Institution ||--o{ Professor : "employs"
-  Professor }o..|{ Department : "teaches for"
+  Department }|..o{ Professor : "directs"
 
   Professor }o..o{ Course : "teaches"
   Course }|..|{ Classroom : "is taught in"
