@@ -40,13 +40,6 @@ This [ER diagram](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_mode
 
 ```mermaid
 erDiagram
-  TermSystem ||--|{ TermPeriod : "is segmented by"
-  Institution }|..|| TermSystem : "adopts"
-
-  Term }|--|| TermSystem : "derives from"
-  Term }|--|| TermPeriod : "takes place during"
-  Institution ||--o{ Term : "schedules"
-
   Institution ||--o{ Campus : "owns"
   Campus ||--|{ Building : "has"
   Building ||--|{ Classroom : "contains"
@@ -68,6 +61,12 @@ erDiagram
   Student }o..o{ Major : "declares"
   Student }o..o{ Minor : "declares"
 
+  Institution }|..|| TermSystem : "adopts"
+  TermSystem ||--|{ TermPeriod : "is segmented by"
+  Term }|--|| TermSystem : "derives from"
+  Term }|--|| TermPeriod : "takes place during"
+
+  Institution ||--o{ Term : "schedules"
   Course }o..o{ Term : "is offered during"
   Student }o..o{ Course : "enrolls in"
 ```
