@@ -26,4 +26,17 @@ The written style of the guidelines follows the conventions established by the F
 
 # Indexes
 
+**Do name indexes based on their parent table and key column(s).** Elements such as included columns, filters, and uniqueness are not incorporated in the name.
+
+> **OPEN:** Improve the naming convention to have explicit variants for all common index types. Consider if uniqueness and the presence of a filter should be included in the convention.
+
+| Type                  | Template / Example  | Note        |
+|-----------------------|---------------------|-------------|
+| Clustered (Row)       |                     | For when the clustered index is not on the primary key. |
+| Nonclustered (Row)    | *ix_{TableName}_{KeyColumnNames}*<br><br>ix_CourseOffering_InstitutionKeyDepartmentKey |    |
+| Clustered (Column)    |                     |             |
+| Nonclustered (Column) |                     |             |
+| Hash (Memory)         |                     |             |
+| Nonclustered (Memory) |                     |             |
+
 **Do create a nonclustered index on foreign key columns that are not already the first and consecutive key columns in another index.** This improves performance for deletes on tables referenced by the foreign key.
