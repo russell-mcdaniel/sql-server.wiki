@@ -16,13 +16,13 @@ The written style of the guidelines follows the conventions established by the F
 
 **Do name constraints based on their type, parent table, and relevant column(s).** The following table provides the naming conventions for each constraint type.
 
-| Type         | Template         | Example      | Note         |
-|--------------|------------------|--------------|--------------|
-| Primary Key  | pk_{TableName}   | pk_Student   |              |
-| Unique       | uk_{TableName}_{KeyColumnNames} | uk_Student_InstitutionKeyDisplayName |    |
-| Foreign Key  | fk_{TableName}\_{KeyColumnNames}_{ParentTableName} | fk_Student_InstitutionKey_Institution |    |
-| Check        | ck_{TableName}_{ColumnNames}    | ck_Course_Level | Complex check constraints may have too many columns to list. Consider using a descriptive name instead of the column list. Use judgement to limit overall length. |
-| Default      | df_{TableName}_{ColumnName}     | df_Program_ProgramType |    |
+| Type         | Template / Example  | Note         |
+|--------------|---------------------|--------------|
+| Primary Key  | *pk_{TableName}*<br><br>pk_Student |    |
+| Unique       | *uk_{TableName}_{KeyColumnNames}*<br><br>uk_Student_InstitutionKeyDisplayName |    |
+| Foreign Key  | *fk_{TableName}\_{KeyColumnNames}_{ParentTableName}*<br><br>fk_Student_InstitutionKey_Institution |    |
+| Check        | *ck_{TableName}_{ColumnNames}*<br><br>ck_Course_Level | Complex check constraints may have too many columns to list. Consider using a descriptive name instead of the column list. Use judgement to limit overall length. |
+| Default      | *df_{TableName}_{ColumnName}*<br><br>df_Program_ProgramType |    |
 
 # Indexes
 
