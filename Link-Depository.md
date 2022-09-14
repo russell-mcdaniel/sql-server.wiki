@@ -11,6 +11,9 @@ This page servers as a depository of database-related resources in various categ
 ### Design Patterns
 
 * [Relational Database Design Patterns?](https://stackoverflow.com/questions/145689/relational-database-design-patterns) (Stack Overflow)
+* [Design Patterns for Relational Databases](http://www.odbms.org/wp-content/uploads/2013/11/PP2.pdf) (paper: Eugenia Stathopoulou, Panos Vassiliadis
+University of Ioannina)
+  * Covers three problem cases in the areas of pivoting (attributes), materialization (abstract class and concrete implementations), and generalization/specialization (supertypes and subtypes) with an emphasis on maintainability.
 * [What are the options for storing hierarchical data in a relational database?](https://stackoverflow.com/questions/4048151/what-are-the-options-for-storing-hierarchical-data-in-a-relational-database) (Stack Overflow)
   * Highly-popular question and response. Includes patterns such as adjacency list, nested set, bridge table, and others as well as links to additional resources.
   * Related:
