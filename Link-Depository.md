@@ -20,6 +20,11 @@ University of Ioannina)
 * [SQL Antipatterns Strike Back](https://www.slideshare.net/billkarwin/sql-antipatterns-strike-back) (SlideShare)
 * [Awesome Software and Architectural Design Patterns](https://github.com/DovAmir/awesome-design-patterns) (GitHub) (see "Databases and storage" section)
 
+#### Hierarchies and Trees
+
+* [Models for Hierarchal Data](https://www.slideshare.net/billkarwin/models-for-hierarchical-data) (SlideShare)
+* [Trees and Hierarchies in SQL](https://www.slideshare.net/ehildebrandt/trees-and-hierarchies-in-sql) (SlideShare)
+
 # Database Development
 
 ### Change Management
@@ -36,7 +41,7 @@ University of Ioannina)
 * [Redgate SQL Monitor](https://www.red-gate.com/products/dba/sql-monitor/)
 * [SentryOne SQL Sentry](https://www.sentryone.com/products/sentryone-platform/sql-sentry/sql-server-performance-monitoring)
 
-# Authors
+# People
 
 * [Joe Celko](https://www.red-gate.com/simple-talk/author/joe-celko/)
 
@@ -47,3 +52,7 @@ University of Ioannina)
 * [SQL BOOK SQL Puzzles](https://sqlbook.io/puzzles)
   * On-site query execution does not support SQL Server, but source code for puzzle schema and data is available.
 * [SQLServerCentral SQL Puzzles Category](https://www.sqlservercentral.com/categories/sql-puzzles)
+
+# Uncategorized
+
+* [Database Star](https://www.databasestar.com/) - Ben Brumm. Writes on SQL topics across various SQL databases.
