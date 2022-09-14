@@ -56,3 +56,4 @@ University of Ioannina)
 # Uncategorized
 
 * [Database Star](https://www.databasestar.com/) - Ben Brumm. Writes on SQL topics across various SQL databases.
+* [Use The Index, Luke!](https://use-the-index-luke.com/) - SQL indexing and performance guide.
