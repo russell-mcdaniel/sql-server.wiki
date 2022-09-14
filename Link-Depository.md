@@ -29,4 +29,9 @@ University of Ioannina)
 * [sqlcheck](https://github.com/jarulraj/sqlcheck) (GitHub) - Check SQL code for anti-patterns.
   * The program examines source code for fairly narrow patterns, so it is unclear how robust this is for general code. For example, it looks like it only considers constraints written as part of the `CREATE TABLE` statement. However, it is an interesting concept and the anti-pattern list provides another resource for thought.
 
-# Operations
+# DevOps
+
+### Monitoring
+
+* [Redgate SQL Monitor](https://www.red-gate.com/products/dba/sql-monitor/)
+* [SentryOne SQL Sentry](https://www.sentryone.com/products/sentryone-platform/sql-sentry/sql-server-performance-monitoring)
