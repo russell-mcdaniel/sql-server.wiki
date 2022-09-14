@@ -41,9 +41,19 @@ University of Ioannina)
 * [Redgate SQL Monitor](https://www.red-gate.com/products/dba/sql-monitor/)
 * [SentryOne SQL Sentry](https://www.sentryone.com/products/sentryone-platform/sql-sentry/sql-server-performance-monitoring)
 
-# People
+# Community Experts
 
-* [Joe Celko](https://www.red-gate.com/simple-talk/author/joe-celko/)
+* Aaron Bertrand
+* Adam Mechanic
+* Bill Karwin - [Blog](https://karwin.com/blog/index.php/category/sql/) | [SlideShare](https://www.slideshare.net/billkarwin/)
+* Brent Ozar
+* Glenn Berry
+* Itzik Ben-Gan
+* Joe Celko - [Simple Talk](https://www.red-gate.com/simple-talk/author/joe-celko/)
+* Kendra Little
+* Kimberly Tripp
+* Paul Randal
+* Paul White
 
 # SQL Puzzles
 
