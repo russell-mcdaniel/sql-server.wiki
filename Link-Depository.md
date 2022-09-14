@@ -35,3 +35,15 @@ University of Ioannina)
 
 * [Redgate SQL Monitor](https://www.red-gate.com/products/dba/sql-monitor/)
 * [SentryOne SQL Sentry](https://www.sentryone.com/products/sentryone-platform/sql-sentry/sql-server-performance-monitoring)
+
+# Authors
+
+* [Joe Celko](https://www.red-gate.com/simple-talk/author/joe-celko/)
+
+# SQL Puzzles
+
+* [Advanced SQL Puzzles](https://advancedsqlpuzzles.com/)
+* [Essential SQL SQL Puzzles Category](https://www.essentialsql.com/tag/sql-puzzles/)
+* [SQL BOOK SQL Puzzles](https://sqlbook.io/puzzles)
+  * On-site query execution does not support SQL Server, but source code for puzzle schema and data is available.
+* [SQLServerCentral SQL Puzzles Category](https://www.sqlservercentral.com/categories/sql-puzzles)
