@@ -24,6 +24,8 @@ University of Ioannina)
     * [Anybody using HierarchyId in production? Is it reliable?](https://dba.stackexchange.com/questions/17302/anybody-using-hierarchyid-in-production-is-it-reliable) (Stack Overflow)
 * [Models for Hierarchal Data](https://www.slideshare.net/billkarwin/models-for-hierarchical-data) (SlideShare)
 * [Trees and Hierarchies in SQL](https://www.slideshare.net/ehildebrandt/trees-and-hierarchies-in-sql) (SlideShare)
+* [Trees In The Database - Advanced data structures](https://www.slideshare.net/quipo/trees-in-the-database-advanced-data-structures) (SlideShare)
+  * Covers some variations to the Nested Intervals approach.
 
 # Database Development
 
