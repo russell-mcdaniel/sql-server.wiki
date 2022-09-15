@@ -21,8 +21,8 @@ University of Ioannina)
 
 * [What are the options for storing hierarchical data in a relational database?](https://stackoverflow.com/questions/4048151/what-are-the-options-for-storing-hierarchical-data-in-a-relational-database) (Stack Overflow)
   * Highly-popular question and response. Includes patterns such as adjacency list, nested set, bridge table, and others as well as links to additional resources. Related:
-  * [Materialized path pattern VS Hierarchyid](https://stackoverflow.com/questions/2695255/materialized-path-pattern-vs-hierarchyid) (Stack Overflow)
-  * [Anybody using HierarchyId in production? Is it reliable?](https://dba.stackexchange.com/questions/17302/anybody-using-hierarchyid-in-production-is-it-reliable) (Stack Overflow)
+    * [Materialized path pattern VS Hierarchyid](https://stackoverflow.com/questions/2695255/materialized-path-pattern-vs-hierarchyid) (Stack Overflow)
+    * [Anybody using HierarchyId in production? Is it reliable?](https://dba.stackexchange.com/questions/17302/anybody-using-hierarchyid-in-production-is-it-reliable) (Stack Overflow)
 * [Models for Hierarchal Data](https://www.slideshare.net/billkarwin/models-for-hierarchical-data) (SlideShare)
 * [Trees and Hierarchies in SQL](https://www.slideshare.net/ehildebrandt/trees-and-hierarchies-in-sql) (SlideShare)
 * [Trees In The Database - Advanced data structures](https://www.slideshare.net/quipo/trees-in-the-database-advanced-data-structures) (SlideShare)
