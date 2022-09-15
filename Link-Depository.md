@@ -50,6 +50,7 @@ University of Ioannina)
 * Adam Mechanic
 * Bill Karwin - [Blog](https://karwin.com/blog/index.php/category/sql/) | [SlideShare](https://www.slideshare.net/billkarwin/)
 * Brent Ozar
+* Chris Date
 * Glenn Berry
 * Itzik Ben-Gan
 * Joe Celko - [Simple Talk](https://www.red-gate.com/simple-talk/author/joe-celko/)
@@ -57,6 +58,7 @@ University of Ioannina)
 * Kimberly Tripp
 * Paul Randal
 * Paul White
+* Tom Kyte
 
 # SQL Puzzles
 
