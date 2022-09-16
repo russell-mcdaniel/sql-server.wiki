@@ -4,15 +4,14 @@ This page servers as a depository of database-related resources in various categ
 
 ### General
 
-* [Data model](https://en.wikipedia.org/wiki/Data_model) (Wikipedia)
-* [Data modeling](https://en.wikipedia.org/wiki/Data_modeling) (Wikipedia)
-* [Still Confused About Identifying vs. Non-Identifying Relationships](https://stackoverflow.com/questions/2814469/still-confused-about-identifying-vs-non-identifying-relationships) (Stack Overflow)
+* [Data model](https://en.wikipedia.org/wiki/Data_model)
+* [Data modeling](https://en.wikipedia.org/wiki/Data_modeling)
+* [Still Confused About Identifying vs. Non-Identifying Relationships](https://stackoverflow.com/questions/2814469/still-confused-about-identifying-vs-non-identifying-relationships)
 
 ### Design Patterns
 
-* [Relational Database Design Patterns?](https://stackoverflow.com/questions/145689/relational-database-design-patterns) (Stack Overflow)
-* [Design Patterns for Relational Databases](http://www.odbms.org/wp-content/uploads/2013/11/PP2.pdf) (paper: Eugenia Stathopoulou, Panos Vassiliadis
-University of Ioannina)
+* [Relational Database Design Patterns?](https://stackoverflow.com/questions/145689/relational-database-design-patterns)
+* [Design Patterns for Relational Databases](http://www.odbms.org/wp-content/uploads/2013/11/PP2.pdf). Paper by Eugenia Stathopoulou and Panos Vassiliadis at the University of Ioannina.
   * Covers three problem cases in the areas of pivoting (attributes), materialization (abstract class and concrete implementations), and generalization/specialization (supertypes and subtypes) with an emphasis on maintainability.
 * [SQL Antipatterns Strike Back](https://www.slideshare.net/billkarwin/sql-antipatterns-strike-back)
 * [Awesome Software and Architectural Design Patterns](https://github.com/DovAmir/awesome-design-patterns). See "Databases and storage" section.
