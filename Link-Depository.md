@@ -59,6 +59,7 @@ This page servers as a depository of database-related resources in various categ
 * Paul Randal
 * Paul White
 * Tom Kyte
+* Vadim Tropashko - [Blog](https://vadimtropashko.wordpress.com/) | [Book - SQL Design Patterns](https://smile.amazon.com/dp/0977671542/)
 
 # SQL Puzzles
 
