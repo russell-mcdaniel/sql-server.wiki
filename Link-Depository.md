@@ -14,19 +14,20 @@ This page servers as a depository of database-related resources in various categ
 * [Design Patterns for Relational Databases](http://www.odbms.org/wp-content/uploads/2013/11/PP2.pdf) (paper: Eugenia Stathopoulou, Panos Vassiliadis
 University of Ioannina)
   * Covers three problem cases in the areas of pivoting (attributes), materialization (abstract class and concrete implementations), and generalization/specialization (supertypes and subtypes) with an emphasis on maintainability.
-* [SQL Antipatterns Strike Back](https://www.slideshare.net/billkarwin/sql-antipatterns-strike-back) (SlideShare)
-* [Awesome Software and Architectural Design Patterns](https://github.com/DovAmir/awesome-design-patterns) (GitHub) (see "Databases and storage" section)
+* [SQL Antipatterns Strike Back](https://www.slideshare.net/billkarwin/sql-antipatterns-strike-back)
+* [Awesome Software and Architectural Design Patterns](https://github.com/DovAmir/awesome-design-patterns). See "Databases and storage" section.
 
 #### Hierarchies and Trees
 
-* [What are the options for storing hierarchical data in a relational database?](https://stackoverflow.com/questions/4048151/what-are-the-options-for-storing-hierarchical-data-in-a-relational-database) (Stack Overflow)
+* [What are the options for storing hierarchical data in a relational database?](https://stackoverflow.com/questions/4048151/what-are-the-options-for-storing-hierarchical-data-in-a-relational-database)
   * Highly-popular question and response. Includes patterns such as adjacency list, nested set, bridge table, and others as well as links to additional resources. Related:
-    * [Materialized path pattern VS Hierarchyid](https://stackoverflow.com/questions/2695255/materialized-path-pattern-vs-hierarchyid) (Stack Overflow)
-    * [Anybody using HierarchyId in production? Is it reliable?](https://dba.stackexchange.com/questions/17302/anybody-using-hierarchyid-in-production-is-it-reliable) (Stack Overflow)
-* [Models for Hierarchal Data](https://www.slideshare.net/billkarwin/models-for-hierarchical-data) (SlideShare)
-* [Trees and Hierarchies in SQL](https://www.slideshare.net/ehildebrandt/trees-and-hierarchies-in-sql) (SlideShare)
-* [Trees In The Database - Advanced data structures](https://www.slideshare.net/quipo/trees-in-the-database-advanced-data-structures) (SlideShare)
+    * [Materialized path pattern VS Hierarchyid](https://stackoverflow.com/questions/2695255/materialized-path-pattern-vs-hierarchyid)
+    * [Anybody using HierarchyId in production? Is it reliable?](https://dba.stackexchange.com/questions/17302/anybody-using-hierarchyid-in-production-is-it-reliable)
+* [Models for Hierarchal Data](https://www.slideshare.net/billkarwin/models-for-hierarchical-data)
+* [Trees and Hierarchies in SQL](https://www.slideshare.net/ehildebrandt/trees-and-hierarchies-in-sql)
+* [Trees In The Database - Advanced data structures](https://www.slideshare.net/quipo/trees-in-the-database-advanced-data-structures)
   * Covers some variations to the Nested Intervals approach.
+* [Rendering Trees with Closure Tables](http://karwin.blogspot.com/2010/03/rendering-trees-with-closure-tables.html). Review the responses from Bill Karwin in the comments as well.
 
 # Database Development
 
