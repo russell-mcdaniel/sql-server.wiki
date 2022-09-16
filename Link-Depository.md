@@ -48,7 +48,7 @@ University of Ioannina)
 
 * Aaron Bertrand
 * Adam Mechanic
-* Bill Karwin - [Blog](https://karwin.com/blog/index.php/category/sql/) | [SlideShare](https://www.slideshare.net/billkarwin/)
+* Bill Karwin - [Blog](https://karwin.com/blog/index.php/category/sql/) | [Blog (Old)](http://karwin.blogspot.com/) | [SlideShare](https://www.slideshare.net/billkarwin/)
 * Brent Ozar
 * Chris Date
 * Glenn Berry
