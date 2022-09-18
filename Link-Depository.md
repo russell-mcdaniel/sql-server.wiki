@@ -27,6 +27,7 @@ This page servers as a depository of database-related resources in various categ
 * [Trees In The Database - Advanced data structures](https://www.slideshare.net/quipo/trees-in-the-database-advanced-data-structures)
   * Covers some variations to the Nested Intervals approach.
 * [Rendering Trees with Closure Tables](http://karwin.blogspot.com/2010/03/rendering-trees-with-closure-tables.html). Review the responses from Bill Karwin in the comments as well.
+* [Hierarchical Data in SQL: The Ultimate Guide](https://www.databasestar.com/hierarchical-data-sql/)
 
 # Database Development
 
