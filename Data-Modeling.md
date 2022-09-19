@@ -3,6 +3,20 @@ This page provides resources for data modeling.
 * [Data model](https://en.wikipedia.org/wiki/Data_model)
 * [Data modeling](https://en.wikipedia.org/wiki/Data_modeling)
 
+# Concepts and Process
+
+Conceptual, logical, and physical design.
+
+Schema design.
+* Normalization.
+  * https://en.wikipedia.org/wiki/Database_normalization
+* Composite keys in child tables for composite relationships (UML).
+  * Is the child *part* of its parent?
+    * https://michaeljswart.com/2012/07/part-of/ - Data Modeling: Composite Relationships
+    * See also identifying vs non-identifying relationships.
+* As-is and as-was when it comes to modeling requirements.
+* Relation to Domain-Driven Design (DDD).
+
 # Design Patterns
 
 * [Relational Database Design Patterns?](https://stackoverflow.com/questions/145689/relational-database-design-patterns)
