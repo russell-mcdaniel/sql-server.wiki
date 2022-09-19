@@ -1,4 +1,4 @@
-This page provides resources covering the discipline of data modeling.
+This page provides resources for data modeling.
 
 * [Data model](https://en.wikipedia.org/wiki/Data_model)
 * [Data modeling](https://en.wikipedia.org/wiki/Data_modeling)
