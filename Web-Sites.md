@@ -33,3 +33,7 @@ A survey of web sites covering SQL Server.
 * Consulting business founded by Tripp and Randal. Hosts articles by them and others.
 
 [Use The Index, Luke!](https://use-the-index-luke.com/) - SQL indexing and performance guide.
+
+# Forums
+
+TBD
