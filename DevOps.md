@@ -1,0 +1,26 @@
+This page provides resources for DevOps.
+
+# Server Configuration and Tuning
+
+Query parallelization settings (query threshold, MAXDOP).
+
+# Monitoring
+
+* [Azure SQL Monitoring and Performance](https://docs.microsoft.com/en-us/azure/azure-sql/database/monitor-tune-overview)
+* [Redgate SQL Monitor](https://www.red-gate.com/products/dba/sql-monitor/)
+* [SentryOne SQL Sentry](https://www.sentryone.com/products/sentryone-platform/sql-sentry/sql-server-performance-monitoring)
+* [SQLWATCH](https://sqlwatch.io/) - [GitHub](https://github.com/marcingminski/sqlwatch)
+
+# Tools
+
+* [SQL Server Maintenance Solution](https://ola.hallengren.com/) (Ola Hallengren) - Backups, index maintenance, etc.
+* [SQL Server PowerShell module](https://docs.microsoft.com/en-us/sql/powershell/sql-server-powershell) (official)
+* [DBA Tools PowerShell module](https://dbatools.io/) - [GitHub](https://github.com/dataplat/dbatools)
+
+# Miscellaneous
+ 
+Azure SQL Migration
+* https://docs.microsoft.com/en-us/azure/azure-sql/database/migrate-to-database-from-sql-server
+* https://azure.microsoft.com/en-us/blog/migrating-to-azure-sql-database-with-zero-downtime-for-read-only-workloads/
+
+I/O performance on Linux. See [Learning SQL Server CDC](/russell-mcdaniel/learning-sql-server-cdc) repository.
