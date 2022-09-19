@@ -64,6 +64,8 @@ This page servers as a depository of database-related resources in various categ
 * Bill Karwin - [Blog](https://karwin.com/blog/index.php/category/sql/) | [Blog (Old)](http://karwin.blogspot.com/) | [SlideShare](https://www.slideshare.net/billkarwin/)
 * Brent Ozar - [Web Site](https://www.brentozar.com/) | [Twitter](https://twitter.com/brento) | [reddit](https://www.reddit.com/user/BrentOzar)
 * Chris Date
+* Erik Darling - [Web Site](https://www.erikdarlingdata.com/) | [Twitter](https://twitter.com/erikdarlingdata) | [GitHub](https://github.com/erikdarlingdata/DarlingData)
+  * See query store, resource pressure, and common XE diagnostic scripts on web site.
 * Glenn Berry
 * Grant Fritchey
 * Itzik Ben-Gan
@@ -77,10 +79,6 @@ This page servers as a depository of database-related resources in various categ
 
 # Web Sites
 
-* [Brent Ozar Unlimited](https://www.brentozar.com/)
-  * Consulting business. Prolific blog.
-* [Darling Data (Erik Darling)](https://www.erikdarlingdata.com/) | [GitHub](https://github.com/erikdarlingdata/DarlingData)
-  * Consultant. Posts articles and diagnostics scripts (query store, resource pressure, common XE).
 * [Microsoft SQL Server Version List](https://sqlserverbuilds.blogspot.com/)
 * [MSSQLTips](https://www.mssqltips.com/)
 * [SQLHA](https://sqlha.com/)
@@ -91,8 +89,7 @@ This page servers as a depository of database-related resources in various categ
 * [SQLServerFast](https://sqlserverfast.com/)
   * Covers execution plans. Good reference on plan properties, operators, etc.
 * [SQLSkills](https://www.sqlskills.com/)
-  * Hosts articles by Kimberly Tripp, Paul Randal, and others.
-  * Consulting business founded by Tripp and Randal.
+  * Consulting business founded by Tripp and Randal. Hosts articles by them and others.
 
 # Forums
 
