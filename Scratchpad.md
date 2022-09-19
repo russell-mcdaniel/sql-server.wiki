@@ -1,4 +1,4 @@
-This page collects loose notes that should be refactored into other pages eventually.
+This page collects loose notes that may eventually be refactored into other pages.
 
 **Expression Standardization.** The schema comparison file in the Build folder of the Learning database project provides preset comparison options to help identify code that causes redeployment of unchanged objects. See Expression Standardization in the [[Coding Guidelines]] for more information.
 
