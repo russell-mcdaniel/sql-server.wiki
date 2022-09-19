@@ -52,6 +52,11 @@ This page servers as a depository of database-related resources in various categ
 * [Redgate SQL Monitor](https://www.red-gate.com/products/dba/sql-monitor/)
 * [SentryOne SQL Sentry](https://www.sentryone.com/products/sentryone-platform/sql-sentry/sql-server-performance-monitoring)
 * [SQLWATCH](https://sqlwatch.io/) - [GitHub](https://github.com/marcingminski/sqlwatch)
+
+### Tools
+
+* [dbatools](https://dbatools.io/) - [GitHub](https://github.com/dataplat/dbatools)
+
 # Experts
 
 * Aaron Bertrand
@@ -73,7 +78,7 @@ This page servers as a depository of database-related resources in various categ
 # Web Sites
 
 * [Brent Ozar Unlimited](https://www.brentozar.com/)
-  * Consulting business. Prolific blog. Hosts articles by 
+  * Consulting business. Prolific blog.
 * [Darling Data (Erik Darling)](https://www.erikdarlingdata.com/) | [GitHub](https://github.com/erikdarlingdata/DarlingData)
   * Consultant. Posts articles and diagnostics scripts (query store, resource pressure, common XE).
 * [Microsoft SQL Server Version List](https://sqlserverbuilds.blogspot.com/)
