@@ -32,6 +32,7 @@ This page servers as a depository of database-related resources in various categ
 * Chris Date
 * Erik Darling - [Web Site](https://www.erikdarlingdata.com/) | [Twitter](https://twitter.com/erikdarlingdata) | [GitHub](https://github.com/erikdarlingdata/DarlingData)
   * See query store, resource pressure, and common XE diagnostic scripts on web site.
+* Erland Sommarskog - [Web Site](https://sommarskog.se/)
 * Glenn Berry
 * Grant Fritchey
 * Itzik Ben-Gan
