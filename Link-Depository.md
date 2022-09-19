@@ -42,6 +42,8 @@ This page servers as a depository of database-related resources in various categ
 
 * [sqlcheck](https://github.com/jarulraj/sqlcheck) (GitHub) - Check SQL code for anti-patterns.
   * The program examines source code for fairly narrow patterns, so it is unclear how robust this is for general code. For example, it looks like it only considers constraints written as part of the `CREATE TABLE` statement. However, it is an interesting concept and the anti-pattern list provides another resource for thought.
+* [SQL Server KIT](https://sqlserver-kit.org/) - [GitHub](https://github.com/ktaranov/sqlserver-kit)
+  * A better, more mature version of what I'm trying to do here.
 
 # DevOps
 
@@ -50,12 +52,12 @@ This page servers as a depository of database-related resources in various categ
 * [Redgate SQL Monitor](https://www.red-gate.com/products/dba/sql-monitor/)
 * [SentryOne SQL Sentry](https://www.sentryone.com/products/sentryone-platform/sql-sentry/sql-server-performance-monitoring)
 
-# Community Experts
+# Experts
 
 * Aaron Bertrand
 * Adam Mechanic
 * Bill Karwin - [Blog](https://karwin.com/blog/index.php/category/sql/) | [Blog (Old)](http://karwin.blogspot.com/) | [SlideShare](https://www.slideshare.net/billkarwin/)
-* Brent Ozar
+* Brent Ozar - [Web Site](https://www.brentozar.com/) | [Twitter](https://twitter.com/brento) | [reddit](https://www.reddit.com/user/BrentOzar)
 * Chris Date
 * Glenn Berry
 * Grant Fritchey
@@ -67,6 +69,27 @@ This page servers as a depository of database-related resources in various categ
 * Paul White
 * Tom Kyte
 * Vadim Tropashko - [Blog](https://vadimtropashko.wordpress.com/) | [Book - SQL Design Patterns](https://smile.amazon.com/dp/0977671542/)
+
+# Web Sites
+
+* [Brent Ozar Unlimited](https://www.brentozar.com/)
+  * Consulting business. Prolific blog. Hosts articles by 
+* [Darling Data (Erik Darling)](https://www.erikdarlingdata.com/) | [GitHub](https://github.com/erikdarlingdata/DarlingData)
+  * Consultant. Posts articles and diagnostics scripts (query store, resource pressure, common XE).
+* [Microsoft SQL Server Version List](https://sqlserverbuilds.blogspot.com/)
+* [MSSQLTips](https://www.mssqltips.com/)
+* [SQLHA](https://sqlha.com/)
+  * Consulting business. Posts articles.
+* [SQLPerformance.com](https://sqlperformance.com/)
+  * Hosts articles by Aaron Bertrand, Itzik Ben-Gan, Paul Randal, Paul White, Rob Farley, and others.
+* [SQLServerCentral](https://www.sqlservercentral.com/)
+* [SQLServerFast](https://sqlserverfast.com/)
+  * Covers execution plans. Good reference on plan properties, operators, etc.
+* [SQLSkills](https://www.sqlskills.com/)
+  * Hosts articles by Kimberly Tripp, Paul Randal, and others.
+  * Consulting business founded by Tripp and Randal.
+
+# Forums
 
 # SQL Puzzles
 
