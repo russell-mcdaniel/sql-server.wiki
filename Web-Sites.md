@@ -1,0 +1,35 @@
+
+
+## Official
+
+[Azure Database](https://azure.microsoft.com/en-us/blog/topics/database/)
+
+[SQL Server Blog](https://techcommunity.microsoft.com/t5/sql-server-blog/bg-p/SQLServer)
+
+## Community
+
+[Database Star](https://www.databasestar.com/)
+* Ben Brumm writes on topics across various SQL databases.
+
+[MSSQLTips](https://www.mssqltips.com/)
+
+[SQLHA](https://sqlha.com/)
+* Consulting business. Posts articles.
+
+[SQLPerformance.com](https://sqlperformance.com/)
+* Hosts articles by Aaron Bertrand, Itzik Ben-Gan, Paul Randal, Paul White, Rob Farley, and others.
+
+[SQLServerCentral](https://www.sqlservercentral.com/)
+
+[SQLServerFast](https://sqlserverfast.com/)
+* Covers execution plans. Good reference on plan properties, operators, etc.
+
+[SQL Server Version List](https://sqlserverbuilds.blogspot.com/)
+
+[SQL Shack](https://www.sqlshack.com/) - [Twitter](https://twitter.com/SQLShack)
+* Community article platform hosted by ApexSQL (Quest).
+
+[SQLSkills](https://www.sqlskills.com/)
+* Consulting business founded by Tripp and Randal. Hosts articles by them and others.
+
+[Use The Index, Luke!](https://use-the-index-luke.com/) - SQL indexing and performance guide.
