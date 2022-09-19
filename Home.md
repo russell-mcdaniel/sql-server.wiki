@@ -1,20 +1,33 @@
 > Work In Progress
 
-**TODO:** Provide a high level roadmap to this wiki as well as major SQL Server resources.
+Welcome to my SQL Server repository wiki. Use this page as a roadmap.
 
-# Database
+For content that has not yet been organized, see the [[scratchpad|Scratchpad]].
 
-The [[Learning Database]] is the foundational artifact for most of the content in the repository.
+# Databases
 
-You'll want to deploy and familiarize yourself with this early on.
+The repository hosts database projects that serve as foundational artifacts for other content here.
 
-# Notes
+* The [[Learning database|Learning Database]] models a basic enrollment tracking system. This provides an understandable, real-world context for queries.
 
-This section collects loose notes that should be refactored into other pages eventually.
+* The [[Demo database|Demo Database]] provides a workspace for focused examples of features and functionality.
 
-**Expression Standardization.** The schema comparison file in the Build folder of the Learning database project provides preset comparison options to help identify code that causes redeployment of unchanged objects. See Expression Standardization in the [[Coding Guidelines]] for more information.
+# Contents
 
-**SQL Server Data Tools (SSDT) and Change Tracking.** Configuring Change Tracking when using composite projects in SSDT has limitations that required an elaborate workaround in a project I worked on previously. The discussion and related bug report can be found here:
+## Disciplines
 
-* https://docs.microsoft.com/en-us/answers/questions/199735/ssdt-alter-table-error-in-composite-project-sql710.html
-* https://developercommunity.visualstudio.com/t/SSDT:-SQL71001-on-ALTER-TABLE-to-configu/1293371
+* Data Modeling
+  * Design Patterns
+
+* Database Development
+  * Querying
+  * Query Optimization
+
+* DevOps
+
+## Community
+
+* Web Sites
+* Experts
+* Tools
+* Forums
