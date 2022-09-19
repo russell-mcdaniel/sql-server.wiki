@@ -13,7 +13,7 @@ Brent Ozar - [Web Site](https://www.brentozar.com/) | [Twitter](https://twitter.
 Chris Date
 
 Erik Darling - [Web Site](https://www.erikdarlingdata.com/) | [Twitter](https://twitter.com/erikdarlingdata) | [GitHub](https://github.com/erikdarlingdata/DarlingData)
-* See query store, resource pressure, and common XE diagnostic scripts on web site.
+* See query store, resource pressure, and common XE diagnostic scripts on the web site.
 
 Erland Sommarskog - [Web Site](https://sommarskog.se/)
 
