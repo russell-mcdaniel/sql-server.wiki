@@ -50,6 +50,8 @@ This page servers as a depository of database-related resources in various categ
 * [SQLServerCentral](https://www.sqlservercentral.com/)
 * [SQLServerFast](https://sqlserverfast.com/)
   * Covers execution plans. Good reference on plan properties, operators, etc.
+* [SQL Shack](https://www.sqlshack.com/) - [Twitter](https://twitter.com/SQLShack)
+  * Community article platform hosted by ApexSQL (Quest).
 * [SQLSkills](https://www.sqlskills.com/)
   * Consulting business founded by Tripp and Randal. Hosts articles by them and others.
 * [Use The Index, Luke!](https://use-the-index-luke.com/) - SQL indexing and performance guide.
