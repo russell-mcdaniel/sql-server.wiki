@@ -11,23 +11,7 @@ This page collects loose notes that may eventually be refactored into other page
 * https://docs.microsoft.com/en-us/answers/questions/199735/ssdt-alter-table-error-in-composite-project-sql710.html
 * https://developercommunity.visualstudio.com/t/SSDT:-SQL71001-on-ALTER-TABLE-to-configu/1293371
 
-This page servers as a depository of database-related resources in various categories.
-
-# Disciplines
-
-## DevOps
-
-### Monitoring
-
-* [Redgate SQL Monitor](https://www.red-gate.com/products/dba/sql-monitor/)
-* [SentryOne SQL Sentry](https://www.sentryone.com/products/sentryone-platform/sql-sentry/sql-server-performance-monitoring)
-* [SQLWATCH](https://sqlwatch.io/) - [GitHub](https://github.com/marcingminski/sqlwatch)
-
-### Tools
-
-* [dbatools](https://dbatools.io/) - [GitHub](https://github.com/dataplat/dbatools)
-
-# Puzzles and Problems
+**Puzzles and Problems.**
 
 * [Advanced SQL Puzzles](https://advancedsqlpuzzles.com/)
 * [Essential SQL SQL Puzzles Category](https://www.essentialsql.com/tag/sql-puzzles/)
