@@ -51,7 +51,7 @@ This page servers as a depository of database-related resources in various categ
 
 * [Redgate SQL Monitor](https://www.red-gate.com/products/dba/sql-monitor/)
 * [SentryOne SQL Sentry](https://www.sentryone.com/products/sentryone-platform/sql-sentry/sql-server-performance-monitoring)
-
+* [SQLWATCH](https://sqlwatch.io/) - [GitHub](https://github.com/marcingminski/sqlwatch)
 # Experts
 
 * Aaron Bertrand
