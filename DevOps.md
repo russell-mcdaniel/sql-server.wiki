@@ -1,6 +1,6 @@
 This page provides resources for DevOps.
 
-# Server Configuration and Tuning
+# Server Configuration
 
 Query parallelization settings (query threshold, MAXDOP).
 
