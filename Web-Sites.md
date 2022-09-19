@@ -1,4 +1,4 @@
-
+A survey of web sites covering SQL Server.
 
 # Official
 
