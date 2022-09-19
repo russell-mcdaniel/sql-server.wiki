@@ -27,14 +27,12 @@ This page servers as a depository of database-related resources in various categ
 
 * [dbatools](https://dbatools.io/) - [GitHub](https://github.com/dataplat/dbatools)
 
-# Forums
-
-TBD
-
-# Puzzles
+# Puzzles and Problems
 
 * [Advanced SQL Puzzles](https://advancedsqlpuzzles.com/)
 * [Essential SQL SQL Puzzles Category](https://www.essentialsql.com/tag/sql-puzzles/)
+* [HackerRank](https://www.hackerrank.com/domains/sql)
+* [LeetCode](https://leetcode.com/study-plan/sql/)
 * [SQL BOOK SQL Puzzles](https://sqlbook.io/puzzles)
   * On-site query execution does not support SQL Server, but source code for puzzle schema and data is available.
 * [SQLServerCentral SQL Puzzles Category](https://www.sqlservercentral.com/categories/sql-puzzles)
