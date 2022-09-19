@@ -68,7 +68,7 @@ This page servers as a depository of database-related resources in various categ
 * Grant Fritchey
 * Itzik Ben-Gan
 * Joe Celko - [Simple Talk](https://www.red-gate.com/simple-talk/author/joe-celko/)
-* Kendra Little
+* Kendra Little - [Web Site](https://littlekendra.com/) | [Twitter](https://twitter.com/Kendra_Little)
 * Kimberly Tripp
 * Paul Randal
 * Paul White
