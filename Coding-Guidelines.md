@@ -74,3 +74,9 @@ CHECK ([FloorNumber]>(0) AND [FloorNumber]<(100))
 Filters
 
 Expression Standardization
+
+# References
+
+* https://www.sqlstyle.guide/
+* https://solutioncenter.apexsql.com/sql-formatting-standards-joins-lists-structure-operations/
+* https://stackoverflow.com/questions/5951245/are-there-any-published-coding-style-guidelines-for-sql
