@@ -28,6 +28,11 @@ This page servers as a depository of database-related resources in various categ
   * Covers some variations to the Nested Intervals approach.
 * [Rendering Trees with Closure Tables](http://karwin.blogspot.com/2010/03/rendering-trees-with-closure-tables.html). Review the responses from Bill Karwin in the comments as well.
 * [Hierarchical Data in SQL: The Ultimate Guide](https://www.databasestar.com/hierarchical-data-sql/)
+* [SQL Server Closure Tables](https://www.red-gate.com/simple-talk/databases/sql-server/t-sql-programming-sql-server/sql-server-closure-tables/)
+
+#### Gaps and Islands
+
+* [Gaps and Islands in SQL Server data](https://www.red-gate.com/simple-talk/databases/sql-server/t-sql-programming-sql-server/gaps-islands-sql-server-data/)
 
 # Database Development
 
