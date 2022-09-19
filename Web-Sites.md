@@ -1,12 +1,12 @@
 
 
-## Official
+# Official
 
 [Azure Database](https://azure.microsoft.com/en-us/blog/topics/database/)
 
 [SQL Server Blog](https://techcommunity.microsoft.com/t5/sql-server-blog/bg-p/SQLServer)
 
-## Community
+# Community
 
 [Database Star](https://www.databasestar.com/)
 * Ben Brumm writes on topics across various SQL databases.
