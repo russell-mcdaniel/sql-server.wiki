@@ -15,17 +15,6 @@ This page servers as a depository of database-related resources in various categ
 
 # Disciplines
 
-## Database Development
-
-### Change Management
-
-### Tools
-
-* [sqlcheck](https://github.com/jarulraj/sqlcheck) (GitHub) - Check SQL code for anti-patterns.
-  * The program examines source code for fairly narrow patterns, so it is unclear how robust this is for general code. For example, it looks like it only considers constraints written as part of the `CREATE TABLE` statement. However, it is an interesting concept and the anti-pattern list provides another resource for thought.
-* [SQL Server KIT](https://sqlserver-kit.org/) - [GitHub](https://github.com/ktaranov/sqlserver-kit)
-  * A better, more mature version of what I'm trying to do here.
-
 ## DevOps
 
 ### Monitoring
