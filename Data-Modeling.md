@@ -1,11 +1,7 @@
-
+This page provides resources covering the discipline of data modeling.
 
 * [Data model](https://en.wikipedia.org/wiki/Data_model)
 * [Data modeling](https://en.wikipedia.org/wiki/Data_modeling)
-
-# Topics
-
-* [Still Confused About Identifying vs. Non-Identifying Relationships](https://stackoverflow.com/questions/2814469/still-confused-about-identifying-vs-non-identifying-relationships)
 
 # Design Patterns
 
@@ -32,3 +28,15 @@
 ## Gaps and Islands
 
 * [Gaps and Islands in SQL Server data](https://www.red-gate.com/simple-talk/databases/sql-server/t-sql-programming-sql-server/gaps-islands-sql-server-data/)
+
+# Topics
+
+* [Still Confused About Identifying vs. Non-Identifying Relationships](https://stackoverflow.com/questions/2814469/still-confused-about-identifying-vs-non-identifying-relationships)
+
+# Tools
+
+* ER/Studio (Idera) - https://www.idera.com/er-studio-enterprise-architecture-solutions/
+* erwin (Quest) - https://www.erwin.com/
+* Hackolade - https://hackolade.com/
+
+Database Star has a [large compendium](https://www.databasestar.com/data-modeling-tools/) of data modeling tools.
