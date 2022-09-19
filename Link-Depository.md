@@ -16,7 +16,7 @@ This page servers as a depository of database-related resources in various categ
 * [SQL Antipatterns Strike Back](https://www.slideshare.net/billkarwin/sql-antipatterns-strike-back)
 * [Awesome Software and Architectural Design Patterns](https://github.com/DovAmir/awesome-design-patterns). See "Databases and storage" section.
 
-#### Hierarchies and Trees
+#### Trees and Hierarchies
 
 * [What are the options for storing hierarchical data in a relational database?](https://stackoverflow.com/questions/4048151/what-are-the-options-for-storing-hierarchical-data-in-a-relational-database)
   * Highly-popular question and response. Includes patterns such as adjacency list, nested set, bridge table, and others as well as links to additional resources. Related:
