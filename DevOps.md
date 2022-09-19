@@ -16,6 +16,8 @@ Query parallelization settings (query threshold, MAXDOP).
 * [SQL Server Maintenance Solution](https://ola.hallengren.com/) (Ola Hallengren) - Backups, index maintenance, etc.
 * [SQL Server PowerShell module](https://docs.microsoft.com/en-us/sql/powershell/sql-server-powershell) (official)
 * [DBA Tools PowerShell module](https://dbatools.io/) - [GitHub](https://github.com/dataplat/dbatools)
+* [Darling Data](https://www.erikdarlingdata.com/) resource/Query Store/XE scripts - [GitHub](https://github.com/erikdarlingdata/DarlingData)
+* [Brent Ozar's First Responder Kit](https://www.brentozar.com/first-aid/) (sp_Blitz*)
 
 # Miscellaneous
  
