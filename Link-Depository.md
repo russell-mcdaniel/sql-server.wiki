@@ -58,6 +58,7 @@ This page servers as a depository of database-related resources in various categ
 * Brent Ozar
 * Chris Date
 * Glenn Berry
+* Grant Fritchey
 * Itzik Ben-Gan
 * Joe Celko - [Simple Talk](https://www.red-gate.com/simple-talk/author/joe-celko/)
 * Kendra Little
