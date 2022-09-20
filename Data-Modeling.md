@@ -27,17 +27,31 @@ Schema design.
 
 ## Trees and Hierarchies
 
+### General
+
 * [What are the options for storing hierarchical data in a relational database?](https://stackoverflow.com/questions/4048151/what-are-the-options-for-storing-hierarchical-data-in-a-relational-database)
   * Highly-popular question and response. Includes patterns such as adjacency list, nested set, bridge table, and others as well as links to additional resources. Related:
-    * [Materialized path pattern VS Hierarchyid](https://stackoverflow.com/questions/2695255/materialized-path-pattern-vs-hierarchyid)
-    * [Anybody using HierarchyId in production? Is it reliable?](https://dba.stackexchange.com/questions/17302/anybody-using-hierarchyid-in-production-is-it-reliable)
 * [Models for Hierarchal Data](https://www.slideshare.net/billkarwin/models-for-hierarchical-data)
 * [Trees and Hierarchies in SQL](https://www.slideshare.net/ehildebrandt/trees-and-hierarchies-in-sql)
 * [Trees In The Database - Advanced data structures](https://www.slideshare.net/quipo/trees-in-the-database-advanced-data-structures)
   * Covers some variations to the Nested Intervals approach.
-* [Rendering Trees with Closure Tables](http://karwin.blogspot.com/2010/03/rendering-trees-with-closure-tables.html). Review the responses from Bill Karwin in the comments as well.
 * [Hierarchical Data in SQL: The Ultimate Guide](https://www.databasestar.com/hierarchical-data-sql/)
+
+### Adjacency List
+
+* [Example: RECURSIVE UNION Tree Traversal](https://sqlanywhere.blogspot.com/2012/10/example-recursive-union-tree-traversal.html)
+* [A real recursion with CTE?](https://stackoverflow.com/questions/11636420/a-real-recursion-with-cte/11637387)
+* [Getting depth-first traversal insted of breadth first in T-SQL](https://stackoverflow.com/questions/23336520/getting-depth-first-traversal-insted-of-breadth-first-in-t-sql)
+
+### Closure Table (Bridge table)
+
+* [Rendering Trees with Closure Tables](http://karwin.blogspot.com/2010/03/rendering-trees-with-closure-tables.html). Review the responses from Bill Karwin in the comments as well.
 * [SQL Server Closure Tables](https://www.red-gate.com/simple-talk/databases/sql-server/t-sql-programming-sql-server/sql-server-closure-tables/)
+
+### Materialized Path
+
+* [Materialized path pattern VS Hierarchyid](https://stackoverflow.com/questions/2695255/materialized-path-pattern-vs-hierarchyid)
+* [Anybody using HierarchyId in production? Is it reliable?](https://dba.stackexchange.com/questions/17302/anybody-using-hierarchyid-in-production-is-it-reliable)
 
 ## Gaps and Islands
 
