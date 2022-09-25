@@ -45,8 +45,9 @@ Schema design.
 
 ### Closure Table (Bridge table)
 
-* [Rendering Trees with Closure Tables](http://karwin.blogspot.com/2010/03/rendering-trees-with-closure-tables.html). Review the responses from Bill Karwin in the comments as well.
 * [SQL Server Closure Tables](https://www.red-gate.com/simple-talk/databases/sql-server/t-sql-programming-sql-server/sql-server-closure-tables/)
+* [Rendering Trees with Closure Tables](http://karwin.blogspot.com/2010/03/rendering-trees-with-closure-tables.html). See the comments for more from Bill Karwin.
+* [Moving Subtrees in Closure Table Hierarchies](https://www.percona.com/blog/2011/02/14/moving-subtrees-in-closure-table/). See the comments for more from Bill Karwin.
 
 ### Materialized Path
 
