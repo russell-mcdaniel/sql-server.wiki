@@ -32,8 +32,12 @@ A survey of web sites covering SQL Server.
 [SQLSkills](https://www.sqlskills.com/)
 * Consulting business founded by Tripp and Randal. Hosts articles by them and others.
 
+[SQLTeam](https://www.sqlteam.com/)
+
 [Use The Index, Luke!](https://use-the-index-luke.com/) - SQL indexing and performance guide.
 
 # Forums
 
-TBD
+[SQL Server (Official)](https://techcommunity.microsoft.com/t5/sql-server/ct-p/SQL-Server)
+
+[SQLTeam](https://forums.sqlteam.com/) ([Legacy](https://www.sqlteam.com/forums/))
