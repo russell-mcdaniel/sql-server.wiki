@@ -35,6 +35,8 @@ Paul Randal
 
 Paul White
 
+Pinal Dave - [Web Site](https://blog.sqlauthority.com/)
+
 Tim Ford
 
 Tom Kyte
