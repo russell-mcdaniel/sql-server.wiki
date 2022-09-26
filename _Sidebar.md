@@ -5,16 +5,18 @@ Disciplines
 * [[Database Development]]
 * [[DevOps]]
 
-[[Web Sites]]
-
-[[Experts]]
+Community
+* [[Web Sites]]
+* [[Forums]]
+* [[Experts]]
 
 Guidelines
 * [[Design Guidelines]]
 * [[Coding Guidelines]]
 
-Repo Databases
+Databases (Repo)
 * [[Demo|Demo Database]]
 * [[Learning|Learning Database]]
 
-[[Scratchpad]]
+Other
+* [[Scratchpad]]
