@@ -25,8 +25,12 @@ The two major styles of database change management are migration-based and state
 * [Plan Explorer](https://www.sentryone.com/plan-explorer) (Solarwinds / SentryOne / SQL Sentry)
 * [sqlcheck](https://github.com/jarulraj/sqlcheck) (GitHub) - Check SQL code for anti-patterns.
   * The program examines source code for fairly narrow patterns, so it is unclear how robust this is for general code. For example, it looks like it only considers constraints written as part of the `CREATE TABLE` statement. However, it is an interesting concept and the anti-pattern list provides another resource for thought.
+
+# Resources
+
+* [SQL Server and Azure SQL Labs and Workshops](https://github.com/microsoft/sqlworkshops) - Learning resources produced and curated by the SQL Server and Azure SQL teams.
 * [SQL Server KIT](https://sqlserver-kit.org/) - [GitHub](https://github.com/ktaranov/sqlserver-kit)
-  * A better, more mature version of what I'm trying to do here.
+  * A more mature version of what this repository is trying to accomplish.
 
 # Client Applications
 
