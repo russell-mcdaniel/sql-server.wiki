@@ -7,7 +7,6 @@ Disciplines
 
 Community
 * [[Web Sites]]
-* [[Forums]]
 * [[Experts]]
 
 Guidelines
