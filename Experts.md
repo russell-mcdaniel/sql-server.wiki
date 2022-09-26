@@ -25,6 +25,8 @@ Itzik Ben-Gan
 
 Joe Celko - [Simple Talk](https://www.red-gate.com/simple-talk/author/joe-celko/)
 
+Kalen Delaney
+
 Kendra Little - [Web Site](https://littlekendra.com/) | [Twitter](https://twitter.com/Kendra_Little)
 
 Kimberly Tripp
@@ -32,6 +34,8 @@ Kimberly Tripp
 Paul Randal
 
 Paul White
+
+Tim Ford
 
 Tom Kyte
 
