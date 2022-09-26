@@ -13,6 +13,10 @@ A survey of web sites covering SQL Server.
 
 [MSSQLTips](https://www.mssqltips.com/)
 
+[scaleSQL](https://www.scalesql.com/)
+* Consulting business by the founder of [SQLTeam.com](https://www.sqlteam.com/).
+* Posts presentations and utilities (e.g. `Is It SQL?` monitoring application).
+
 [SQLHA](https://sqlha.com/)
 * Consulting business. Posts articles.
 
