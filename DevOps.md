@@ -1,10 +1,10 @@
 This page provides resources for DevOps.
 
-# Server Configuration
+## Server Configuration
 
 Query parallelization settings (query threshold, MAXDOP).
 
-# Monitoring
+## Monitoring
 
 ### Applications
 
@@ -21,7 +21,7 @@ Query parallelization settings (query threshold, MAXDOP).
 
 * [Monitoring the health of hundreds of instances, what would/do you use?](https://www.reddit.com/r/SQLServer/comments/xp8eph/monitoring_the_health_of_hundreds_of_instances/)
 
-# Tools
+## Tools
 
 * [SQL Server Maintenance Solution](https://ola.hallengren.com/) (Ola Hallengren) - Backups, index maintenance, etc.
 * [SQL Server PowerShell module](https://docs.microsoft.com/en-us/sql/powershell/sql-server-powershell) (official)
@@ -29,7 +29,7 @@ Query parallelization settings (query threshold, MAXDOP).
 * [Darling Data](https://www.erikdarlingdata.com/) resource/Query Store/XE scripts - [GitHub](https://github.com/erikdarlingdata/DarlingData)
 * [Brent Ozar's First Responder Kit](https://www.brentozar.com/first-aid/) (sp_Blitz*)
 
-# Miscellaneous
+## Miscellaneous
  
 Azure SQL Migration
 * https://docs.microsoft.com/en-us/azure/azure-sql/database/migrate-to-database-from-sql-server
