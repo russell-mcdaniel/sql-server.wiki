@@ -4,7 +4,7 @@ A non-exhaustive list of experts in the SQL and SQL Server community.
 
 Aaron Bertrand
 
-Adam Mechanic
+Adam Machanic
 
 Bill Karwin - [Blog](https://karwin.com/blog/index.php/category/sql/) | [Blog (Old)](http://karwin.blogspot.com/) | [SlideShare](https://www.slideshare.net/billkarwin/)
 
