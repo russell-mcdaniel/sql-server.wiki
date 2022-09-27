@@ -17,6 +17,8 @@ A survey of web sites covering SQL Server.
 * Consulting business by the founder of [SQLTeam.com](https://www.sqlteam.com/).
 * Posts presentations and utilities (e.g. `Is It SQL?` monitoring application).
 
+[Simple Talk](https://www.red-gate.com/simple-talk/) ([Archives](https://www.sqlservercentral.com/categories/simple-talk))
+
 [SQLAuthority](https://blog.sqlauthority.com/)
 
 [SQLHA](https://sqlha.com/)
