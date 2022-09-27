@@ -14,7 +14,7 @@ A survey of web sites covering SQL Server.
 [MSSQLTips](https://www.mssqltips.com/)
 
 [scaleSQL](https://www.scalesql.com/)
-* Consulting business by the founder of [SQLTeam.com](https://www.sqlteam.com/).
+* Consulting business by the founder of [SQLTeam](https://www.sqlteam.com/).
 * Posts presentations and utilities (e.g. `Is It SQL?` monitoring application).
 
 [Simple Talk](https://www.red-gate.com/simple-talk/) | [Archives](https://www.sqlservercentral.com/categories/simple-talk)
