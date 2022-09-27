@@ -46,6 +46,8 @@ A survey of web sites covering SQL Server.
 
 # Forums
 
-[SQL Server (Official)](https://techcommunity.microsoft.com/t5/sql-server/ct-p/SQL-Server)
+[SQL Server](https://techcommunity.microsoft.com/t5/sql-server/ct-p/SQL-Server) (Official)
+
+[/r/SQLServer](https://www.reddit.com/r/SQLServer/)
 
 [SQLTeam](https://forums.sqlteam.com/) | [Archives](https://www.sqlteam.com/forums/)
