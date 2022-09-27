@@ -11,6 +11,7 @@ Query parallelization settings (query threshold, MAXDOP).
 * [Is It SQL?](https://www.scalesql.com/isitsql/)
 * [Redgate SQL Monitor](https://www.red-gate.com/products/dba/sql-monitor/)
 * [SentryOne SQL Sentry](https://www.sentryone.com/products/sentryone-platform/sql-sentry/sql-server-performance-monitoring)
+* [SQLGrease](https://www.sqlgrease.com/)
 * [SQLWATCH](https://sqlwatch.io/) - [GitHub](https://github.com/marcingminski/sqlwatch)
 
 ### Documentation
