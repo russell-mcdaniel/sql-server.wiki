@@ -6,11 +6,20 @@ Query parallelization settings (query threshold, MAXDOP).
 
 # Monitoring
 
-* [Azure SQL Monitoring and Performance](https://docs.microsoft.com/en-us/azure/azure-sql/database/monitor-tune-overview)
+### Applications
+
 * [Is It SQL?](https://www.scalesql.com/isitsql/)
 * [Redgate SQL Monitor](https://www.red-gate.com/products/dba/sql-monitor/)
 * [SentryOne SQL Sentry](https://www.sentryone.com/products/sentryone-platform/sql-sentry/sql-server-performance-monitoring)
 * [SQLWATCH](https://sqlwatch.io/) - [GitHub](https://github.com/marcingminski/sqlwatch)
+
+### Documentation
+
+* [Azure SQL Monitoring and Performance](https://docs.microsoft.com/en-us/azure/azure-sql/database/monitor-tune-overview)
+
+### Discussion
+
+* [Monitoring the health of hundreds of instances, what would/do you use?](https://www.reddit.com/r/SQLServer/comments/xp8eph/monitoring_the_health_of_hundreds_of_instances/)
 
 # Tools
 
