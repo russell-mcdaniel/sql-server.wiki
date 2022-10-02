@@ -6,7 +6,7 @@ The Demo database is the base artifact for certain feature, tool, and script dem
 
 Once the SQL Server instance in Docker is up and running (see the repository README), you can deploy the database.
 
-1. **Create a password file.**
+1. **Configure the `sa` password.**
 
    In the database project directory, create a text file named `Publish-Demo-Password-Sa.txt`. In this file, include the password used to initialize the `sa` account for the SQL Server instance in Docker. This provides the credentials for the database publishing script.
 
