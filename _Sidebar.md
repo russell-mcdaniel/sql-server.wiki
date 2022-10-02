@@ -1,22 +1,22 @@
 [[Home]]
 
+Setup
+* [[SQL Server Container]]
+* [[Demo Database]]
+
 Disciplines
 * [[Data Architecture]]
 * [[Data Modeling]]
 * [[Database Development]]
 * [[DevOps]]
 
-Community
-* [[Web Sites]]
-* [[Experts]]
-
 Guidelines
 * [[Design Guidelines]]
 * [[Coding Guidelines]]
 
-Setup
-* [[SQL Server Container]]
-* [[Demo Database]]
+Community
+* [[Web Sites]]
+* [[Experts]]
 
 Other
 * [[Scratchpad]]
