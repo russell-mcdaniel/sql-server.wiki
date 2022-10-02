@@ -31,5 +31,5 @@ Configure the Docker container for SQL Server.
    From a PowerShell command prompt, execute this command:
 
    ```
-   > docker exec -u 0 learning-sql-server-mssql-1 bash -c "chown -Rv mssql /var/opt/demo/mssql"
+   > docker exec -u 0 sql-server-mssql-1 bash -c "chown -Rv mssql /var/opt/demo/mssql"
    ```
