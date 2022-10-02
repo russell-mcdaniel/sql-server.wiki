@@ -1,6 +1,7 @@
 [[Home]]
 
 Disciplines
+* [[Data Architecture]]
 * [[Data Modeling]]
 * [[Database Development]]
 * [[DevOps]]
