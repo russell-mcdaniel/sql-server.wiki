@@ -14,8 +14,9 @@ Guidelines
 * [[Design Guidelines]]
 * [[Coding Guidelines]]
 
-Examples
-* [[Demo|Demo Database]]
+Setup
+* [[SQL Server|SQL Server Container]]
+* [[Demo Database]]
 
 Other
 * [[Scratchpad]]
