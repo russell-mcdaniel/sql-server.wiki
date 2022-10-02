@@ -8,6 +8,8 @@ The [[Demo database|Demo Database]] serves as the foundational artifact for cert
 
 ## Disciplines
 
+Data Architecture
+
 Data Modeling
 * Design Patterns
 
