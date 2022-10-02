@@ -13,9 +13,8 @@ Guidelines
 * [[Design Guidelines]]
 * [[Coding Guidelines]]
 
-Databases (Repo)
+Examples
 * [[Demo|Demo Database]]
-* [[Learning|Learning Database]]
 
 Other
 * [[Scratchpad]]
