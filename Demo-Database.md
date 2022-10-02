@@ -61,7 +61,7 @@ erDiagram
 
 The database is initially configured with the settings listed here.
 
-**TODO:** Continue documenting SQL Server and database settings.
+> **TODO:** Continue documenting SQL Server and database settings.
 
 **Collation.** The project uses the `Latin1_General_100_CI_AS_SC` collation. This collation is the counterpart to the default, but deprecated, `SQL_Latin1_General_CP1_CI_AS` collation. The UTF-8 variation is not necessary because all character attributes are defined using Unicode data types (e.g. nvarchar). [Reference](https://docs.microsoft.com/en-us/sql/relational-databases/collations/collation-and-unicode-support)
 
