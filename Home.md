@@ -1,6 +1,6 @@
 > Work In Progress
 
-For content that has not yet been organized, see the [[scratchpad|Scratchpad]].
+For content that is not yet organized, see the [[scratchpad|Scratchpad]] page.
 
 ## Database
 
