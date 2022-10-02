@@ -15,7 +15,7 @@ Guidelines
 * [[Coding Guidelines]]
 
 Setup
-* [[SQL Server|SQL Server Container]]
+* [[SQL Server Container]]
 * [[Demo Database]]
 
 Other
