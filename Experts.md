@@ -8,7 +8,7 @@ Adam Machanic - [LinkedIn](https://www.linkedin.com/in/adammachanic/) | [Web Sit
 
 Bill Karwin - [Blog](https://karwin.com/blog/index.php/category/sql/) | [Blog (Old)](http://karwin.blogspot.com/) | [SlideShare](https://www.slideshare.net/billkarwin/)
 
-Brent Ozar - [Web Site](https://www.brentozar.com/) | [Twitter](https://twitter.com/brento) | [reddit](https://www.reddit.com/user/BrentOzar)
+Brent Ozar - [Web Site](https://www.brentozar.com/) | [Twitter](https://twitter.com/brento) | [YouTube](https://www.youtube.com/c/BrentOzarUnlimited) | [reddit](https://www.reddit.com/user/BrentOzar)
 
 Chris Date
 
