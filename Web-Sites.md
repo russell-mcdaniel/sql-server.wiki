@@ -42,6 +42,8 @@ A survey of web sites covering SQL Server.
 
 [SQLTeam](https://www.sqlteam.com/)
 
+[SQL Undercover](https://sqlundercover.com/) - [GitHub](https://github.com/SQLUndercover)
+
 [Use The Index, Luke!](https://use-the-index-luke.com/) | [Modern SQL](https://modern-sql.com/)
 * *Use The Index, Luke!* is the web version of the [SQL Performance Explained](https://sql-performance-explained.com/) book.
 
