@@ -34,7 +34,7 @@ A survey of web sites covering SQL Server.
 
 [SQL Server Version List](https://sqlserverbuilds.blogspot.com/)
 
-[SQL Shack](https://www.sqlshack.com/) - [Twitter](https://twitter.com/SQLShack)
+[SQL Shack](https://www.sqlshack.com/) | [Twitter](https://twitter.com/SQLShack)
 * Community article platform hosted by ApexSQL (Quest).
 
 [SQLSkills](https://www.sqlskills.com/)
@@ -42,7 +42,7 @@ A survey of web sites covering SQL Server.
 
 [SQLTeam](https://www.sqlteam.com/)
 
-[SQL Undercover](https://sqlundercover.com/) - [GitHub](https://github.com/SQLUndercover)
+[SQL Undercover](https://sqlundercover.com/) | [GitHub](https://github.com/SQLUndercover)
 
 [Use The Index, Luke!](https://use-the-index-luke.com/) | [Modern SQL](https://modern-sql.com/)
 * *Use The Index, Luke!* is the web version of the [SQL Performance Explained](https://sql-performance-explained.com/) book.
