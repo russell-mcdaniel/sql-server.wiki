@@ -18,6 +18,7 @@ A survey of web sites covering SQL Server.
 * Posts presentations and utilities (e.g. `Is It SQL?` monitoring application).
 
 [Simple Talk](https://www.red-gate.com/simple-talk/) | [Archives](https://www.sqlservercentral.com/categories/simple-talk)
+* Used to be part of SQLServerCentral before Red Gate acquisition.
 
 [SQLAuthority](https://blog.sqlauthority.com/)
 
@@ -28,6 +29,7 @@ A survey of web sites covering SQL Server.
 * Hosts articles by Aaron Bertrand, Itzik Ben-Gan, Paul Randal, Paul White, Rob Farley, and others.
 
 [SQLServerCentral](https://www.sqlservercentral.com/)
+* Acquired by Red Gate in 2006 ([story](https://www.infoworld.com/article/2640092/red-gate-s-acquisition.html) | [story](https://www.sqlservercentral.com/blogs/ssc-bought-out-by-red-gate-now-what))
 
 [SQLServerFast](https://sqlserverfast.com/)
 * Covers execution plans. Good reference on plan properties, operators, etc.
