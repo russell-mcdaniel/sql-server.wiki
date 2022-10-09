@@ -43,6 +43,6 @@ The written style of the guidelines follows the conventions established by the F
 
 ## User-Defined Types
 
-**Consider defining UDTs for logical types used across multiple tables.** This ensures consistent definitions across the database.
+**Consider defining UDTs for logical types used across multiple tables.** This ensures consistent definitions are used throughout the database.
 
-**Consider defining UDTs for text-based keys.** This ensures consistent definitions between keys and foreign keys across tables.
+**Consider defining UDTs for text-based keys.** This ensures definitions are consistent between keys and foreign keys across tables.
