@@ -2,7 +2,7 @@ This page provides resources for database development.
 
 See also: [[Design Guidelines]] | [[Coding Guidelines]]
 
-# Change Management
+## Change Management
 
 The two major styles of database change management are migration-based and state-based.
 
@@ -20,29 +20,37 @@ The two major styles of database change management are migration-based and state
   * Azure Data Studio includes preview support for [SDK-style database projects](https://docs.microsoft.com/en-us/sql/azure-data-studio/extensions/sql-database-project-extension-sdk-style-projects).
 * Redgate SQL Compare
 
-# Tools
+## Tools
+
+### Data Generation
+
+* [Data generators for SQL Server?](https://stackoverflow.com/questions/157600/data-generators-for-sql-server) (Stack Overflow)
+* [Devart Data Generator for SQL Server](https://www.devart.com/dbforge/sql/data-generator/)
+* [Red Gate SQL Data Generator](https://www.red-gate.com/products/sql-development/sql-data-generator/)
+* [generatedata.com](https://generatedata.com/)
+
+### Other Tools
 
 * [Plan Explorer](https://www.sentryone.com/plan-explorer) (Solarwinds / SentryOne / SQL Sentry)
 * [sqlcheck](https://github.com/jarulraj/sqlcheck) (GitHub) - Check SQL code for anti-patterns.
   * The program examines source code for fairly narrow patterns, so it is unclear how robust this is for general code. For example, it looks like it only considers constraints written as part of the `CREATE TABLE` statement. However, it is an interesting concept and the anti-pattern list provides another resource for thought.
 
-# Resources
+## Resources
 
 * [SQL Server and Azure SQL Labs and Workshops](https://github.com/microsoft/sqlworkshops)
   * Learning resources produced and curated by the SQL Server and Azure SQL teams.
 * [SQL Server KIT](https://sqlserver-kit.org/) - [GitHub](https://github.com/ktaranov/sqlserver-kit)
   * A more mature version of what this repository is trying to accomplish.
 
-# Client Applications
+## Client Applications
 
-## Core Libraries
+### Core Libraries
 
 [Microsoft.Data.SqlClient](https://github.com/dotnet/SqlClient)
 * Built-in retry policy. Compare with [Polly](http://www.thepollyproject.org/) ([GitHub](https://github.com/App-vNext/Polly)).
-## Object Relational Mappers (ORM)
 
-Dapper
+### Object Relational Mappers (ORM)
 
-EF Core
-
-NHibernate
+* Dapper
+* EF Core
+* NHibernate
