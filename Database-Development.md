@@ -46,8 +46,8 @@ The two major styles of database change management are migration-based and state
 
 ### Core Libraries
 
-[Microsoft.Data.SqlClient](https://github.com/dotnet/SqlClient)
-* Built-in retry policy. Compare with [Polly](http://www.thepollyproject.org/) ([GitHub](https://github.com/App-vNext/Polly)).
+* [Microsoft.Data.SqlClient](https://github.com/dotnet/SqlClient)
+  * Built-in retry policy. Compare with [Polly](http://www.thepollyproject.org/) ([GitHub](https://github.com/App-vNext/Polly)).
 
 ### Object Relational Mappers (ORM)
 
