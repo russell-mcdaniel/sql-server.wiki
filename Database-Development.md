@@ -39,7 +39,7 @@ The two major styles of database change management are migration-based and state
 
 * [SQL Server and Azure SQL Labs and Workshops](https://github.com/microsoft/sqlworkshops)
   * Learning resources produced and curated by the SQL Server and Azure SQL teams.
-* [SQL Server KIT](https://sqlserver-kit.org/) - [GitHub](https://github.com/ktaranov/sqlserver-kit)
+* [SQL Server KIT](https://sqlserver-kit.org/) | [GitHub](https://github.com/ktaranov/sqlserver-kit)
   * A more mature version of what this repository is trying to accomplish.
 
 ## Client Applications
