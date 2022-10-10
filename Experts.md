@@ -1,6 +1,6 @@
 A non-exhaustive list of experts in the SQL and SQL Server community.
 
-## Experts
+## The List
 
 Aaron Bertrand
 
