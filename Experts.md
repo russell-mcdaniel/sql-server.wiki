@@ -12,7 +12,7 @@ Brent Ozar - [Web Site](https://www.brentozar.com/) | [Twitter](https://twitter.
 
 Chris Date
 
-Erik Darling - [Web Site](https://www.erikdarlingdata.com/) | [Twitter](https://twitter.com/erikdarlingdata) | [GitHub](https://github.com/erikdarlingdata/DarlingData)
+Erik Darling - [Web Site](https://www.erikdarlingdata.com/) | [Twitter](https://twitter.com/erikdarlingdata) | [YouTube](https://www.youtube.com/c/ErikDarlingData) | [GitHub](https://github.com/erikdarlingdata/DarlingData)
 * See query store, resource pressure, and common XE diagnostic scripts on the web site.
 
 Erland Sommarskog - [Web Site](https://sommarskog.se/)
@@ -27,7 +27,7 @@ Joe Celko - [Simple Talk](https://www.red-gate.com/simple-talk/author/joe-celko/
 
 Kalen Delaney
 
-Kendra Little - [Web Site](https://littlekendra.com/) | [Twitter](https://twitter.com/Kendra_Little)
+Kendra Little - [Web Site](https://littlekendra.com/) | [Twitter](https://twitter.com/Kendra_Little) | [YouTube](https://www.youtube.com/c/LittleKendra)
 
 Kimberly Tripp
 
