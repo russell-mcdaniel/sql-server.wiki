@@ -11,6 +11,10 @@ This page collects loose notes that may eventually be refactored into other page
 * https://docs.microsoft.com/en-us/answers/questions/199735/ssdt-alter-table-error-in-composite-project-sql710.html
 * https://developercommunity.visualstudio.com/t/SSDT:-SQL71001-on-ALTER-TABLE-to-configu/1293371
 
+**Drug library storage patent.** Coauthored patent on efficient storage of versioned drug libraries.
+
+* https://patents.google.com/patent/WO2022098676A1
+
 **Puzzles and Problems**
 
 * [Advanced SQL Puzzles](https://advancedsqlpuzzles.com/)
