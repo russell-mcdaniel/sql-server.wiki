@@ -15,6 +15,19 @@ This page collects loose notes that may eventually be refactored into other page
 
 * https://patents.google.com/patent/WO2022098676A1
 
+**Standards and compliance resources.** Catalog and organize some key standards and compliance resources.
+
+* [Common Criteria](https://en.wikipedia.org/wiki/Common_Criteria)
+  * [SQL Server C2 auditing](https://learn.microsoft.com/en-us/sql/database-engine/configure-windows/common-criteria-compliance-enabled-server-configuration-option)
+
+* [Trusted Computer System Evaluation Criteria](https://en.wikipedia.org/wiki/Trusted_Computer_System_Evaluation_Criteria)
+  * [SQL Server Common Criteria compliance](https://learn.microsoft.com/en-us/sql/database-engine/configure-windows/c2-audit-mode-server-configuration-option)
+  * C2 auditing superseded by Common Criteria compliance in SQL Server.
+
+* [HIPAA](https://en.wikipedia.org/wiki/Health_Insurance_Portability_and_Accountability_Act)
+  * [reddit discussion](https://www.reddit.com/r/SQLServer/comments/y26is0/if_you_were_setting_up_a_database_for_phipii_data/) - Search for more
+  * https://compliancy-group.com/ - Not advocating, just something I stumbled across.
+
 **Puzzles and Problems**
 
 * [Advanced SQL Puzzles](https://advancedsqlpuzzles.com/)
