@@ -31,6 +31,8 @@ Kendra Little - [Web Site](https://littlekendra.com/) | [Twitter](https://twitte
 
 Kimberly Tripp
 
+Melissa Coates - [Web Site](https://www.coatesdatastrategies.com/) | [SQL Chick (Legacy)](https://www.sqlchick.com/)
+
 Paul Randal
 
 Paul White
