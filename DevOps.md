@@ -24,11 +24,12 @@ Query parallelization settings (query threshold, MAXDOP).
 
 ## Tools
 
+* [Darling Data](https://www.erikdarlingdata.com/) resource/Query Store/XE scripts - [GitHub](https://github.com/erikdarlingdata/DarlingData)
+* [DBA Tools PowerShell module](https://dbatools.io/) - [GitHub](https://github.com/dataplat/dbatools)
+* [First Responder Kit (Brent Ozar)](https://www.brentozar.com/first-aid/) (sp_Blitz*)
+* [SQL Database Recovery Tool](https://www.stellarinfo.com/sql-recovery.php)
 * [SQL Server Maintenance Solution](https://ola.hallengren.com/) (Ola Hallengren) - Backups, index maintenance, etc.
 * [SQL Server PowerShell module](https://docs.microsoft.com/en-us/sql/powershell/sql-server-powershell) (official)
-* [DBA Tools PowerShell module](https://dbatools.io/) - [GitHub](https://github.com/dataplat/dbatools)
-* [Darling Data](https://www.erikdarlingdata.com/) resource/Query Store/XE scripts - [GitHub](https://github.com/erikdarlingdata/DarlingData)
-* [Brent Ozar's First Responder Kit](https://www.brentozar.com/first-aid/) (sp_Blitz*)
 
 ## Miscellaneous
  
