@@ -8,6 +8,7 @@ Query parallelization settings (query threshold, MAXDOP).
 
 ### Applications
 
+* [DBA Dash](https://dbadash.com/)
 * [Is It SQL?](https://www.scalesql.com/isitsql/)
 * [Redgate SQL Monitor](https://www.red-gate.com/products/dba/sql-monitor/)
 * [SentryOne SQL Sentry](https://www.sentryone.com/products/sentryone-platform/sql-sentry/sql-server-performance-monitoring)
