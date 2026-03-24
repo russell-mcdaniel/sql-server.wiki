@@ -55,6 +55,7 @@ Expression Standardization
 * Do surround numeric constants with parentheses.
 * Do quote attribute names (surround with brackets).
 * Do not use spaces in separate values and operators.
+* Do write `IN` clauses as a series of `OR` clauses.
 * Do capitalize data types, keywords, and functions like the generated code. Capitalization is not consistent across objects. Run the schema comparison tool to see the capitalization that must be used in each case.
 
 Example Expression (Original):
